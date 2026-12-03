@@ -1,0 +1,625 @@
+[
+  {
+    "objectID": "teaching/index-en.html",
+    "href": "teaching/index-en.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "During the tenure as Professor of Statistics and Quantitative Methods at the Catholic University of Eichstätt-Ingolstadt (1994-2023), numerous teaching areas were offered and many scientific theses were supervised."
+  },
+  {
+    "objectID": "teaching/index-en.html#teaching-areas",
+    "href": "teaching/index-en.html#teaching-areas",
+    "title": "Teaching",
+    "section": "Teaching Areas",
+    "text": "Teaching Areas\n\n\nStatistics and Quantitative Methods\nFundamentals of Statistics, Descriptive Statistics, Probability Theory, Statistical Inference\n\n\nForecasting\nStatistical Forecasting Methods, Time Series Analysis, Forecasting Models, Forecast Evaluation\n\n\nTime Series Analysis\nARIMA Models, Exponential Smoothing, Seasonal Analysis, Calendar Effects\n\n\nData Science\nData Science Tools, Data Science Concepts, Data Science Methods and Data Science Theory\nSince WS 2025/26: Data Science Tools (English language, Winter Semester) as part of MSc Data Science and MSc Business Analytics & Operation Research\n\n\nData Mining\nData Mining Methods, Machine Learning, Knowledge Discovery, Applications in Marketing\n\n\nOperations Research\nOptimization Methods, Linear Programming, Decision Models"
+  },
+  {
+    "objectID": "teaching/index-en.html#teaching-philosophy",
+    "href": "teaching/index-en.html#teaching-philosophy",
+    "title": "Teaching",
+    "section": "Teaching Philosophy",
+    "text": "Teaching Philosophy\n\n\nPractical Relevance\nLinking theoretical methods with practical applications from business\n\n\nMethodological Depth\nConveying solid knowledge of statistical methods and their application\n\n\nSoftware Competence\nPractical experience with statistical software (R, Python, commercial systems)\n\n\nResearch Orientation\nIncorporating current research results into teaching"
+  },
+  {
+    "objectID": "teaching/index-en.html#teaching-materials",
+    "href": "teaching/index-en.html#teaching-materials",
+    "title": "Teaching",
+    "section": "Teaching Materials",
+    "text": "Teaching Materials\n\n\n\nTeaching materials (scripts, slides, exercises) are not currently available to the public.\nIf interested in specific materials, please contact via email."
+  },
+  {
+    "objectID": "teaching/index-en.html#contact",
+    "href": "teaching/index-en.html#contact",
+    "title": "Teaching",
+    "section": "Contact",
+    "text": "Contact\n\nFor questions about teaching or teaching materials:\n📧 ulrich.kuesters@ku.de\n\n\n\nNote: This page is under construction. Content will be added later."
+  },
+  {
+    "objectID": "research/index-en.html",
+    "href": "research/index-en.html",
+    "title": "Research Areas",
+    "section": "",
+    "text": "Machine Learning Methods and Data Science\n\nData Mining Methods in Marketing\nRule-based Expert Systems\nMachine Learning Methods for Time Series and Cross-sectional Data\nKnowledge Discovery in Marketing Databases\n\n\n\n\nR and RMarkdown/Quarto with RStudio IDE as Primary Software Tools\n\nR\nRStudio\nTidyverse\nTidyverts\nMLR\nLLM Support\n\n\n\n\nSelection and Evaluation of Business Forecasting Methods\n\nComparison and Evaluation of Different Forecasting Methods\nAutomated Forecasting Systems\nBenchmarking of Commercial Forecasting Software\nBest Practices for Industry\nAutomatic Model Selection\nOutlier Detection and Diagnostics\nMonitoring of Forecasting Models\nProcess Change Diagnostics\n\n\n\n\nTime Series Analysis with Calendar Effects\n\nShort-term Forecasting of Daily Time Series\nTreatment of Calendar Effects\nSeasonal Box-Jenkins Models\nARMAX Models with Exogenous Variables\n\n\n\n\nForecasting of Prices and Price Change Events\n\nTime Series Event Forecasting\nPredictive Event Forecasting for Consumer Goods Prices\nMonitoring for Optimization of Purchase Timing Decisions\nRandom Forests for Price Prediction"
+  },
+  {
+    "objectID": "research/index-en.html#focus-areas",
+    "href": "research/index-en.html#focus-areas",
+    "title": "Research Areas",
+    "section": "",
+    "text": "Machine Learning Methods and Data Science\n\nData Mining Methods in Marketing\nRule-based Expert Systems\nMachine Learning Methods for Time Series and Cross-sectional Data\nKnowledge Discovery in Marketing Databases\n\n\n\n\nR and RMarkdown/Quarto with RStudio IDE as Primary Software Tools\n\nR\nRStudio\nTidyverse\nTidyverts\nMLR\nLLM Support\n\n\n\n\nSelection and Evaluation of Business Forecasting Methods\n\nComparison and Evaluation of Different Forecasting Methods\nAutomated Forecasting Systems\nBenchmarking of Commercial Forecasting Software\nBest Practices for Industry\nAutomatic Model Selection\nOutlier Detection and Diagnostics\nMonitoring of Forecasting Models\nProcess Change Diagnostics\n\n\n\n\nTime Series Analysis with Calendar Effects\n\nShort-term Forecasting of Daily Time Series\nTreatment of Calendar Effects\nSeasonal Box-Jenkins Models\nARMAX Models with Exogenous Variables\n\n\n\n\nForecasting of Prices and Price Change Events\n\nTime Series Event Forecasting\nPredictive Event Forecasting for Consumer Goods Prices\nMonitoring for Optimization of Purchase Timing Decisions\nRandom Forests for Price Prediction"
+  },
+  {
+    "objectID": "research/index-en.html#methodological-approaches",
+    "href": "research/index-en.html#methodological-approaches",
+    "title": "Research Areas",
+    "section": "Methodological Approaches",
+    "text": "Methodological Approaches\n\nStatistical Time Series Models\n\nARIMA and SARIMA Models\nExponential Smoothing Methods\nBox-Jenkins Methodology\nARMAX Models with Exogenous Variables\n\n\n\nBayesian Methods\n\nBayesian Dynamic Models\nBayesian Mixture Model Approaches\nLatent Variable Models\n\n\n\nMachine Learning\n\nRandom Forests\nMachine Learning Methods\nData Mining Algorithms\nRule-based Systems\nDeep Neural Networks\nLarge Language Models & Coding Agents\n\n\n\nMonitoring and Diagnostics\n\nOutlier Diagnostics\nProcess Change Diagnostics\nModel Monitoring\nThreshold Analyses"
+  },
+  {
+    "objectID": "research/index-en.html#application-areas",
+    "href": "research/index-en.html#application-areas",
+    "title": "Research Areas",
+    "section": "Application Areas",
+    "text": "Application Areas\n\nRetail\nDemand Forecasting, Price Monitoring\n\nDemand Forecasting\nPrice Monitoring\n\n\n\nLogistics\nInventory Management, Supply Chain Management\n\nInventory Management\nSupply Chain Management\n\n\n\nBanking\nATM Transactions, Volatility Forecasting\n\nATM Transactions\nVolatility Forecasting\n\n\n\nE-Commerce\nConsumer Electronics, Price Change Events\n\nConsumer Electronics\nPrice Change Events\n\n\n\nProduction\nProduction Planning and Control\n\nProduction Planning\nProduction Control"
+  },
+  {
+    "objectID": "publications/contributions-en.html",
+    "href": "publications/contributions-en.html",
+    "title": "Contributions to Journals, Books, and Conferences",
+    "section": "",
+    "text": "Küsters, Ulrich; Arminger, Gerhard\nIn: Gilchrist, Ronald; Francis, Brian; Whittaker, J. (Hrsg.): Generalized Linear Models. Lecture Notes in Statistics 32, Springer Verlag, Berlin Heidelberg New York Tokyo 1985, S. 15-26."
+  },
+  {
+    "objectID": "publications/contributions-en.html#section",
+    "href": "publications/contributions-en.html#section",
+    "title": "Contributions to Journals, Books, and Conferences",
+    "section": "",
+    "text": "Küsters, Ulrich; Arminger, Gerhard\nIn: Gilchrist, Ronald; Francis, Brian; Whittaker, J. (Hrsg.): Generalized Linear Models. Lecture Notes in Statistics 32, Springer Verlag, Berlin Heidelberg New York Tokyo 1985, S. 15-26."
+  },
+  {
+    "objectID": "publications/contributions-en.html#section-1",
+    "href": "publications/contributions-en.html#section-1",
+    "title": "Contributions to Journals, Books, and Conferences",
+    "section": "1986",
+    "text": "1986\n\nStatistische Verfahren zur Analyse qualitativer Variablen\nArminger, Gerhard; Küsters, Ulrich\nBericht zum Forschungsprojekt 8302/3 der Bundesanstalt für Straßenwesen, Bereich Unfallforschung, 1986, 197 S.\nReihe: Forschungsberichte der Bundesanstalt für Straßenwesen, 147\n\n\nAnalyse von Kontingenztabellen und qualitativen abhängigen Variablen\nArminger, Gerhard; Küsters, Ulrich\nStatistik-Software, 3. Konferenz über die Wissenschaftliche Anwendung von Statistik-Software, 1985, Fischer, 1986, S. 15-32\nISBN: 3-437-40170-X\n\n\nHierarchische Mittelwert- und Kovarianzstrukturmodelle mit nichtmetrischen endogenen Variablen\nKüsters, Ulrich; Arminger, Gerhard\nOperations Research Proceedings 1985, DGOR, 14th Annual Meeting, Springer, 1986, S. 347-357\nISBN: 3-540-16506-1, 0-387-16506-1"
+  },
+  {
+    "objectID": "publications/contributions-en.html#section-2",
+    "href": "publications/contributions-en.html#section-2",
+    "title": "Contributions to Journals, Books, and Conferences",
+    "section": "1988",
+    "text": "1988\n\nLatent Trait Models with Indicators of Mixed Measurement Level\nArminger, Gerhard; Küsters, Ulrich\nIn: Langeheine, R. und Rost, J. (Hrsg.): Latent Trait and Latent Class Models. Plenum Publisher, New York 1988, S. 51-73.\n\n\nLIMDEP - Ein vielseitiges Programmsystem zur Schätzung von Regressionsmodellen für abhängige Variablen beliebigen Meßniveaus\nKüsters, Ulrich\nIn: Faulbaum, F. und Uehlinger, H.M. (Hrsg.): Fortschritte der Statistik Software 1. Gustav Fischer Verlag, Stuttgart 1988, S. 289-298.\nISBN: 3-437-50320-0"
+  },
+  {
+    "objectID": "publications/contributions-en.html#section-3",
+    "href": "publications/contributions-en.html#section-3",
+    "title": "Contributions to Journals, Books, and Conferences",
+    "section": "1989",
+    "text": "1989\n\nHierarchical mean and covariance structure models\nKüsters, Ulrich\nStatistical Papers, 30(1), 83-104\nISSN: 0932-5026\n\n\nConstruction principles for latent trait models\nArminger, Gerhard; Küsters, Ulrich\nSociological Methodology, 19(1), 369-393\nDOI: 10.2307/270958\n\n\nProgrammieren in GAUSS: eine Einführung in das Programmieren statistischer und numerischer Algorithmen\nKüsters, Ulrich; Arminger, Gerhard\nFischer, 1989, VIII, 315 S.\nISBN: 3-437-40206-4"
+  },
+  {
+    "objectID": "publications/contributions-en.html#section-4",
+    "href": "publications/contributions-en.html#section-4",
+    "title": "Contributions to Journals, Books, and Conferences",
+    "section": "1990",
+    "text": "1990\n\nA note on sequential ML estimates and their asymptotic covariances\nKüsters, Ulrich\nStatistical Papers, 31(1), 131-145\nISSN: 0932-5026\n\n\nModelle zur Analyse von zensierten, dichotomen und ordinalen Paneldaten\nKüsters, Ulrich; Schepers, Andreas\nLineare Modelle zur Analyse von Paneldaten, Westdeutscher Verlag, 1990, S. 173-200\nISBN: 3-531-12176-6\n\n\nLISCOMP: a Program to Analyse Linear Structural Equations with Non-metric Indicators\nKüsters, Ulrich; Schepers, Andreas\nFortschritte der Statistik-Software 2, SoftStat ’89, 5. Konferenz über die Wissenschaftliche Anwendung von Statistik-Software, Heidelberg, 1989, Fischer, 1990, S. 126-135\nISBN: 3-437-50335-9"
+  },
+  {
+    "objectID": "publications/contributions-en.html#section-5",
+    "href": "publications/contributions-en.html#section-5",
+    "title": "Contributions to Journals, Books, and Conferences",
+    "section": "1991",
+    "text": "1991\n\nAnalysis of Non-metric Dependent Variables\nKüsters, Ulrich\nComputers in the Humanities and the Social Sciences, Cologne Computer Conference 1988, Saur, 1991, S. 241-246\nISBN: 3-598-11041-3\n\n\nToward a General Model for Longitudinal Change in Categorical and Continuous Variables Observed with Error\nArminger, Gerhard; Küsters, Ulrich\nStatistical Models for Longitudinal Studies of Health, Oxford University Press, 1991, S. 367-381\nISBN: 0-19-505473-3 Reihe: Monographs in epidemiology and biostatistics, 16\n\n\nThe analysis of non-metric endogenous variables in latent variable models: the MECOSA approach\nSchepers, Andreas; Arminger, Gerhard; Küsters, Ulrich\nEconometric Decision Models, Second International Conference on Econometric Decision Models, University of Hagen, August 29 - September 1, 1989, Springer, 1991, S. 459-472\nISBN: 3-540-54373-2"
+  },
+  {
+    "objectID": "publications/contributions-en.html#section-6",
+    "href": "publications/contributions-en.html#section-6",
+    "title": "Contributions to Journals, Books, and Conferences",
+    "section": "1992",
+    "text": "1992\n\nProgramming Languages for the Development of Statistical Expert Systems\nKüsters, Ulrich\nAdvances in Statistical Software 3, SoftStat ’91, The 6th Conference on the Scientific Use of Statistical Software, April 7-12, 1991, Heidelberg, Fischer, 1992, S. 19-30\nISBN: 3-437-40280-3, 1-56081-348-2"
+  },
+  {
+    "objectID": "publications/contributions-en.html#section-7",
+    "href": "publications/contributions-en.html#section-7",
+    "title": "Contributions to Journals, Books, and Conferences",
+    "section": "1994",
+    "text": "1994\n\nRESI: a short tutorial on regression diagnostics\nKüsters, Ulrich; Bianchi, Carlo\nIn: Calzolari, G. (1994): Software Sperimentali per la Statistica: Una racolta di programmi didattico-applicativi. Firenze, S. 45-70."
+  },
+  {
+    "objectID": "publications/contributions-en.html#section-8",
+    "href": "publications/contributions-en.html#section-8",
+    "title": "Contributions to Journals, Books, and Conferences",
+    "section": "1995",
+    "text": "1995\n\nSoftware Review: Autobox 3.0 and SCA PC-Expert\nKüsters, Ulrich\nThe Forum: joint newsletter of IABF and IIF, 8(2), 1-6"
+  },
+  {
+    "objectID": "publications/contributions-en.html#section-9",
+    "href": "publications/contributions-en.html#section-9",
+    "title": "Contributions to Journals, Books, and Conferences",
+    "section": "1996",
+    "text": "1996\n\nSubjektive Intervention und Prozeßänderungsdiagnostik in bayesianischen Prognosemodellen\nKüsters, Ulrich\nEichstätter Universitätsreden, 98, Kastner, 1996, 45 S.\nISBN: 3-9805007-3-X, 3-7917-1491-0\n\n\nOutlier Diagnostics in ARMAX Models\nKüsters, Ulrich; Scharffenberger, Ulrich; Steffen, Jens Peter\nIn: Faulbaum, Frank; Bandilla, Wolfgang (Hrsg.): Advances in statistical software 5, Lucius & Lucius, 1996, S. 569-579\nISBN: 3-8282-0001-X\n\n\nMatrix Programming Languages for Statistical Computing: a Detailed Comparison of GAUSS, MATLAB and Ox\nKüsters, Ulrich; Steffen, Jens Peter\nIngolstadt, 1996, 41 S.\n\n\nOutlier Recognition Time Path in SARIMAX models: a case study\nKüsters, Ulrich; Steffen, Jens Peter\nIngolstadt, 1996, 12 S."
+  },
+  {
+    "objectID": "publications/contributions-en.html#section-10",
+    "href": "publications/contributions-en.html#section-10",
+    "title": "Contributions to Journals, Books, and Conferences",
+    "section": "1997",
+    "text": "1997\n\nMatrix Programming Languages for Statistical Computing: a Comparison of GAUSS, MATLAB and Ox\nKüsters, Ulrich; Steffen, Jens Peter\nIn: Bandilla, Wolfgang; Faulbaum Frank (Hrsg.): Advances in statistical software 6, Lucius & Lucius, 1997, S. 349-362\nISBN: 3-8282-0032-X"
+  },
+  {
+    "objectID": "publications/contributions-en.html#section-11",
+    "href": "publications/contributions-en.html#section-11",
+    "title": "Contributions to Journals, Books, and Conferences",
+    "section": "1999",
+    "text": "1999\n\nBayesianische dynamische Modelle als moderne Nachfolger exponentieller Glättungsmodelle\nKüsters, Ulrich\nIn: Hippner, Hajo; Meyer, Matthias; Wilde, Klaus-Dieter (Hrsg.): Computer based marketing: das Handbuch zur Marketinginformatik, 2. Auflage, Vieweg, 1999, S. 625-627\nISBN: 3-528-15586-8\n\n\nAutomatische Modellselektion in SARIMAX-Modellen\nKüsters, Ulrich; Steffen, Jens Peter\nIn: Hippner, Hajo; Meyer, Matthias; Wilde, Klaus-Dieter (Hrsg.): Computer based marketing, Vieweg, 1999, S. 629-631\nISBN: 3-528-15586-8"
+  },
+  {
+    "objectID": "publications/contributions-en.html#section-12",
+    "href": "publications/contributions-en.html#section-12",
+    "title": "Contributions to Journals, Books, and Conferences",
+    "section": "2001",
+    "text": "2001\n\nData Mining Methoden: Einordnung und Überblick\nKüsters, Ulrich\nIn: Hippner, Hajo; Küsters, Ulrich; Meyer, Matthias; Wilde, Klaus D. (Hrsg.): Handbuch Data Mining im Marketing, Vieweg, 2001, S. 95-130\nISBN: 3-528-05713-0\n\n\nTraditionelle Verfahren der multivariaten Statistik\nKüsters, Ulrich; Kalinowski, Christoph\nIn: Hippner, Hajo; Küsters, Ulrich; Meyer, Matthias; Wilde, Klaus D. (Hrsg.): Handbuch Data Mining im Marketing, Vieweg, 2001, S. 131-192\nISBN: 3-528-05713-0\n\n\nZeitreihenanalyse und Prognoseverfahren: ein methodischer Überblick über klassische Ansätze\nKüsters, Ulrich; Bell, Michael\nIn: Hippner, Hajo; Küsters, Ulrich; Meyer, Matthias; Wilde, Klaus D. (Hrsg.): Handbuch Data Mining im Marketing, Vieweg, 2001, S. 255-297\nISBN: 3-528-05713-0"
+  },
+  {
+    "objectID": "publications/contributions-en.html#section-13",
+    "href": "publications/contributions-en.html#section-13",
+    "title": "Contributions to Journals, Books, and Conferences",
+    "section": "2004",
+    "text": "2004\n\nMultivariate exponentielle Glättung: ein Fallbeispiel mit zeitreihenübergreifenden Komponenten\nKüsters, Ulrich; Vogt, Oliver\nIn: Metz, Rainer; Lösch, Manfred; Edel, Klaus (Hrsg.): Zeitreihenanalyse in der empirischen Wirtschaftsforschung: Festschrift für Winfried Stier zum 65. Geburtstag, Lucius & Lucius, 2004, S. 101-123\nISBN: 3-8282-0244-6"
+  },
+  {
+    "objectID": "publications/contributions-en.html#section-14",
+    "href": "publications/contributions-en.html#section-14",
+    "title": "Contributions to Journals, Books, and Conferences",
+    "section": "2005",
+    "text": "2005\n\nMonitoring von Prognosemodellen\nKüsters, Ulrich; Becker, Claudia\nIn: Mertens, Peter; Rässler, Susanne (Hrsg.): Prognoserechnung, 6. Auflage, Physica-Verlag, 2005, S. 335-365\nISBN: 978-3-7908-1606-8, 978-3-7908-0216-0\n\n\nEvaluation, Kombination und Auswahl betriebswirtschaftlicher Prognoseverfahren\nKüsters, Ulrich\nIn: Mertens, Peter; Rässler, Susanne (Hrsg.): Prognoserechnung, 6. Auflage, Physica-Verlag, 2005, S. 367-404\nISBN: 978-3-7908-1606-8, 978-3-7908-0216-0"
+  },
+  {
+    "objectID": "publications/contributions-en.html#section-15",
+    "href": "publications/contributions-en.html#section-15",
+    "title": "Contributions to Journals, Books, and Conferences",
+    "section": "2006",
+    "text": "2006\n\nForecasting software: Past, present and future\nKüsters, Ulrich; McCullough, B. D.; Bell, Michael\nInternational Journal of Forecasting, 22(3), 599-615\nDOI: Peer-Review-Journal"
+  },
+  {
+    "objectID": "publications/contributions-en.html#section-16",
+    "href": "publications/contributions-en.html#section-16",
+    "title": "Contributions to Journals, Books, and Conferences",
+    "section": "2008",
+    "text": "2008\n\nForecast Pro Unlimited: an Off-the-Shelf-Solution for Large-Volume Forecasting\nKüsters, Ulrich; Thyson, Janko\nForesight: The International Journal of Applied Forecasting, (11), 43-49\nISSN: 1555-9068\n\n\nPrognose von Geldautomatenumsätzen mit SARIMAX-Modellen: eine Fallstudie\nScholze, Stephan; Küsters, Ulrich\nSelected Papers of the Annual International Conference of the German Operations Research Society (GOR), Saarbrücken, September 5-7, 2007, Springer, 2008, S. 283-288\nISBN: 978-3-540-77903-2 Reihe: Operations Research Proceedings"
+  },
+  {
+    "objectID": "publications/contributions-en.html#section-17",
+    "href": "publications/contributions-en.html#section-17",
+    "title": "Contributions to Journals, Books, and Conferences",
+    "section": "2012",
+    "text": "2012\n\nPrognose sporadischer Nachfragen\nKüsters, Ulrich; Speckenbach, Jan\nIn: Mertens, Peter; Rässler, Susanne (Hrsg.): Prognoserechnung, Physica-Verlag, 2012"
+  },
+  {
+    "objectID": "publications/contributions-en.html#section-18",
+    "href": "publications/contributions-en.html#section-18",
+    "title": "Contributions to Journals, Books, and Conferences",
+    "section": "2015",
+    "text": "2015\n\nForecasting zero-inflated price changes with a Markov switching mixture model for autoregressive and heteroscedastic time series\nKömm, Holger; Küsters, Ulrich\nInternational Journal of Forecasting, 31(3), 598-608\nDOI: 10.1016/j.ijforecast.2014.10.008 ISSN: 0169-2070, 1872-8200\n\n\nKonkurrierende Prognoseverfahren für die Lagerhaltung\nKüsters, Ulrich; Nieberle, Ekaterina; Speckenbach, Jan\nIn: Claus, Thorsten; Hermann, Frank; Manitz, Michael (Hrsg.): Produktionsplanung und –steuerung, Springer, 2015, S. 153-178\nISBN: 978-3-662-43542-7, 978-3-662-43541-0"
+  },
+  {
+    "objectID": "publications/contributions-en.html#section-19",
+    "href": "publications/contributions-en.html#section-19",
+    "title": "Contributions to Journals, Books, and Conferences",
+    "section": "2018",
+    "text": "2018\n\nShould I buy my new iPhone now? Predictive Event Forecasting for Zero-Inflated Consumer Goods Prices\nBuchwitz, Benjamin; Küsters, Ulrich\nInternational Conference on Information Systems, ICIS 2018, San Francisco, CA, 2018, S. 1-16\nISBN: 978-0-9966831-7-3 Typ: Peer-reviewed paper"
+  },
+  {
+    "objectID": "publications/contributions-en.html#section-20",
+    "href": "publications/contributions-en.html#section-20",
+    "title": "Contributions to Journals, Books, and Conferences",
+    "section": "2019",
+    "text": "2019\n\nTime Series Event Forecasting in Consumer Electronic Markets using Random Forests\nBuchwitz, Benjamin; Falkenberg, Anne; Küsters, Ulrich\nProceedings of the 2019 Pre-ICIS SIGDSA Symposium, München, 2019\nTyp: Peer-reviewed paper"
+  },
+  {
+    "objectID": "publications/contributions-en.html#section-21",
+    "href": "publications/contributions-en.html#section-21",
+    "title": "Contributions to Journals, Books, and Conferences",
+    "section": "2021",
+    "text": "2021\n\nIdentifying Covid-19 lockdown net effects on the demand of grocery store sales incorporating trend, cycles, seasonality and calendric effects\nReinhard, Philipp; Küsters, Ulrich; Sternbeck, Michael; Kuhn, Heinrich\n31st European Conference on Operational Research (EURO 2021), 11-14 Juni 2021, Athen, Greece and Online\nTyp: Veranstaltungsbeitrag: Kongress/Konferenz/Symposium/Tagung, Vortrag"
+  },
+  {
+    "objectID": "publications/contributions-en.html#bibtex-export",
+    "href": "publications/contributions-en.html#bibtex-export",
+    "title": "Contributions to Journals, Books, and Conferences",
+    "section": "BiBTeX Export",
+    "text": "BiBTeX Export\n\n\nAll BiBTeX entries for download:\n📄 BiBTeX Contributions (All Entries)\n\n\n\n\n📚 All Publication Categories →"
+  },
+  {
+    "objectID": "index-en.html",
+    "href": "index-en.html",
+    "title": "Prof. Dr. Ulrich Küsters",
+    "section": "",
+    "text": "Professor of Statistics and Quantitative Methods (emeritus)\nStatistics · Forecasting Methods · Time Series Analysis · Data Mining\n\n📧 ulrich.kuesters@ku.de 🔗 LinkedIn Profile\n\n\n\nUlrich Küsters was Professor and Chair of Statistics and Quantitative Methods from 1994 until his retirement in 2023 at the School of Business, Catholic University of Eichstätt-Ingolstadt. Since 2023, he focuses on his lecturing assignments at the Catholic University in the field of Data Science as well as his expert review activities in industry.\n➡ Learn more\n\n\n\n\n\n\nProf. Dr. Ulrich Küsters"
+  },
+  {
+    "objectID": "index-en.html#about-me",
+    "href": "index-en.html#about-me",
+    "title": "Prof. Dr. Ulrich Küsters",
+    "section": "",
+    "text": "Ulrich Küsters was Professor and Chair of Statistics and Quantitative Methods from 1994 until his retirement in 2023 at the School of Business, Catholic University of Eichstätt-Ingolstadt. Since 2023, he focuses on his lecturing assignments at the Catholic University in the field of Data Science as well as his expert review activities in industry.\n➡ Learn more"
+  },
+  {
+    "objectID": "index-en.html#research-areas",
+    "href": "index-en.html#research-areas",
+    "title": "Prof. Dr. Ulrich Küsters",
+    "section": "Research Areas",
+    "text": "Research Areas\n\n\nData Mining & Machine Learning\n\nMachine Learning Methods\nData Science Methods\nRule-based Expert Systems\n\n\n\nForecasting Methods and Time Series Analysis\n\nSelection and Evaluation of Business Forecasting Methods\nAutomatic Forecasting\nOutlier Diagnostics\nMonitoring\nAnalysis of Sporadic Time Series and Extrapolations with Calendar Effects\n\n\n\nData Science Tools\n\nDevelopment Environments such as R and RStudio for Computational Statistics & Data Analysis\nData Analysis Packages such as Tidyverse & Tidyverts & Tidymodels\nUsage of LLMs and Agent-based Coding Tools"
+  },
+  {
+    "objectID": "index-en.html#recent-selected-publications",
+    "href": "index-en.html#recent-selected-publications",
+    "title": "Prof. Dr. Ulrich Küsters",
+    "section": "Recent Selected Publications",
+    "text": "Recent Selected Publications\n\n\nCompeting Forecasting Methods for Inventory Management\nNieberle, Ekaterina; Speckenbach, Jan; Küsters, Ulrich\nIn: Production Planning and Control, Springer, 2021 | DOI: 10.1007/978-3-662-64291-7_10\n\n\nIdentifying Covid-19 Lockdown Net Effects on the Demand of Grocery Store Sales\nReinhard, Philipp; Küsters, Ulrich; Sternbeck, Michael; Kuhn, Heinrich\n31st European Conference on Operational Research (EURO 2021) | Link\n\n\nTime Series Event Forecasting in Consumer Electronic Markets using Random Forests\nBuchwitz, Benjamin; Falkenberg, Anne; Küsters, Ulrich\nProceedings of the 2019 Pre-ICIS SIGDSA Symposium | Link\n\n\nForecasting Zero-Inflated Price Changes with a Markov Switching Mixture Model\nKömm, Holger; Küsters, Ulrich\nInternational Journal of Forecasting, 31(3), 2015 | DOI: 10.1016/j.ijforecast.2014.10.008\n\n\nShould I Buy My New iPhone Now? Predictive Event Forecasting for Zero-Inflated Consumer Goods Prices\nBuchwitz, Benjamin; Küsters, Ulrich\nInternational Conference on Information Systems (ICIS 2018) | Link\n\n\n\n📚 All Publications →"
+  },
+  {
+    "objectID": "cv-en.html",
+    "href": "cv-en.html",
+    "title": "Curriculum Vitae & Competencies",
+    "section": "",
+    "text": "📧 Email: ulrich.kuesters@ku.de\n\n\n\n📍\n\n\nCatholic University of Eichstätt-Ingolstadt School of Business, Ingolstadt Auf der Schanz 49 85049 Ingolstadt  🗺️ View on Google Maps\n\n\n\n📞 Phone: +49-841-937-21846\n\n\n\n\n\nFirst comes the business problem, then the data, then the applied science, and only then the methods.\nBut without a thorough knowledge of methods and robust software systems, one does not know which methods are applicable, which data must be collected and combined, how the data must be processed, and which problems are amenable to solution and which are not.\nAnd: pull the emergency brake in time if an approach is not successful.\n\n\n\n\n\n\n\nResearch Areas\n\n\n\n\n\n\nDate of Birth: December 14, 1956\nPlace of Birth: Göppingen, Baden-Württemberg\nNationality: German\nAddress: Semmelmühlweg 7, 85049 Ingolstadt\n\n\n\n\n\n\n\n1977-1983 | Bergische Universität Wuppertal\nDiploma Economist (Diplom-Ökonom), June 24, 1983\n\n\n\n1984-1986 | Bergische Universität Wuppertal\nDr. rer. oec., December 12, 1986\n\n\n\n1987-1991 | Bergige Universität Wuppertal\nPrivatdozent (University Lecturer), June 10, 1991\n\n\n\n\n\n\n\n\n\n1984-1985 | Bergische Universität Wuppertal, Chair of Business Statistics\n(Parallel to doctoral scholarship from the German National Academic Foundation)\n\n\n\n1985-1987 | Bergische Universität Wuppertal, Chair of Business Statistics (BAT IIa)\n\n\n\n1987-1989 | Bergische Universität Wuppertal, Chair of Business Statistics (C1)\n\n\n\n1989-1990 | IBM Science Center Pisa, Italy, Department of Econometrics\nDivision Mathematical Statistics and Econometrics\n\n\n\n1991-1992 | Bergische Universität Wuppertal, Chair of Business Statistics (C2)\n\n\n\n1992-1994 | IBM Heidelberg Science Center, Institute for Supercomputing & Applied Mathematics\n\n\n\n1994 | IBM Heidelberg Science Center, Institute for Supercomputing & Applied Mathematics\n\n\n\nSince 1994 | Catholic University of Eichstätt-Ingolstadt\nHolder of the Chair of Statistics and Quantitative Methods\n2012-2014: Vice President for Studies and Teaching\n\n\n\n\n\n\n\nCurrent Research Areas:\n\nStatistical Forecasting Methods (Early Warning Systems, Forecast Evaluation, Sales Forecasting) and Data Mining\nForecasting Methods for Sporadic Demand Patterns for Inventory Management and Spare Parts Supply\nForecasting of Prices and Sales of Consumer Goods and Commodities (including Agricultural Commodities)\nComputational Statistics, Software Development with R, Data Science, Big Data\nEconomic and Social Statistics, Statistical Models for Sociological and Microeconometric Applications\nMachine Learning Methods, Rule-based Expert Systems\nProgramming of Algorithms (Statistics & AI)\nDemand Forecasting in Supply Chain Management\n\n\n\n📚 View All Publications →\n\n\n\n\n\n\n\nReal-time Monitoring of Consumer Goods Markets Using Automated Web Data Mining\nForecasting and Evaluation of Sporadic Demands\nDevelopment of Leading Indicators for the Service Sector: Forecasting and Evaluation\nAutomatic Forecasting and Monitoring of Large Price Time Series Data Bases\n\n\n\n\n\n\n\n\nDecades of experience in applying statistical methods in various industries (industry, retail, banking, public sector, etc.) and application areas (demand forecasting, supply chain management, planning, etc.)\nBroad and deep knowledge of statistical methods with a focus on statistical forecasting methods, time series analysis, as well as data mining and data science methods including machine learning\nExtensive experience in developing and implementing forecasting and data analysis algorithms\nExtensive practical experience in computer-based data analysis\nSolid knowledge of selected AI methods (expert systems, machine learning, etc.)\nA good sense of whether methods work or not\n\n\n\n\n\n\n\nFocus in the last two decades:\nR and RMarkdown/Quarto with the RStudio IDE as primary software tools. Using R libraries R-Base, Tidyverse (including ggplot2) and ML libraries such as mlr and keras (primarily under Windows or in the cloud). Occasionally supplemented by Python, mySQL and LaTeX.\nIntensive use of numerous software systems since 1977:\n\nOperating Systems: VM/CMS, AIX, Linux, Windows\nProgramming Languages: Fortran77, GAUSS, APL2, Ox, MATLAB, S-Plus, R, Python\nDatabases: mySQL and various others\nMarkup Languages: Markdown, Bookmaster, LaTeX\nOffice Tools: MS-Office, LibreOffice\nDedicated Systems in SCM\n\n\n\n\n\n\n\n\n\nHead of the Forecasting Methods Working Group (2006-2015)\n\n\n\nAssociate Editor of Foresight Journal (2006-2014)\n\n\n\nMember\n\n\n\n\n\n\n\nNumerous scientific reviews parallel to academic activities\n\n\n\nForesight: The International Journal of Applied Forecasting Reviewing manuscripts for the official journal of the International Institute of Forecasters\nGOR Conference Reviewing contributions for the GOR conference proceedings\nDFG (German Research Foundation) Reviewing various DFG grant applications\nGerman National Academic Foundation Reviewing scholarships for students and doctoral candidates\nVarious Universities Several comparative reviews in the context of professorship appointments as well as reviews for habilitation procedures"
+  },
+  {
+    "objectID": "cv-en.html#basic-philosophy-of-practice",
+    "href": "cv-en.html#basic-philosophy-of-practice",
+    "title": "Curriculum Vitae & Competencies",
+    "section": "",
+    "text": "First comes the business problem, then the data, then the applied science, and only then the methods.\nBut without a thorough knowledge of methods and robust software systems, one does not know which methods are applicable, which data must be collected and combined, how the data must be processed, and which problems are amenable to solution and which are not.\nAnd: pull the emergency brake in time if an approach is not successful."
+  },
+  {
+    "objectID": "cv-en.html#academic-research-areas",
+    "href": "cv-en.html#academic-research-areas",
+    "title": "Curriculum Vitae & Competencies",
+    "section": "",
+    "text": "Research Areas"
+  },
+  {
+    "objectID": "cv-en.html#personal-information",
+    "href": "cv-en.html#personal-information",
+    "title": "Curriculum Vitae & Competencies",
+    "section": "",
+    "text": "Date of Birth: December 14, 1956\nPlace of Birth: Göppingen, Baden-Württemberg\nNationality: German\nAddress: Semmelmühlweg 7, 85049 Ingolstadt"
+  },
+  {
+    "objectID": "cv-en.html#education",
+    "href": "cv-en.html#education",
+    "title": "Curriculum Vitae & Competencies",
+    "section": "",
+    "text": "1977-1983 | Bergische Universität Wuppertal\nDiploma Economist (Diplom-Ökonom), June 24, 1983\n\n\n\n1984-1986 | Bergische Universität Wuppertal\nDr. rer. oec., December 12, 1986\n\n\n\n1987-1991 | Bergige Universität Wuppertal\nPrivatdozent (University Lecturer), June 10, 1991"
+  },
+  {
+    "objectID": "cv-en.html#professional-career",
+    "href": "cv-en.html#professional-career",
+    "title": "Curriculum Vitae & Competencies",
+    "section": "",
+    "text": "1984-1985 | Bergische Universität Wuppertal, Chair of Business Statistics\n(Parallel to doctoral scholarship from the German National Academic Foundation)\n\n\n\n1985-1987 | Bergische Universität Wuppertal, Chair of Business Statistics (BAT IIa)\n\n\n\n1987-1989 | Bergische Universität Wuppertal, Chair of Business Statistics (C1)\n\n\n\n1989-1990 | IBM Science Center Pisa, Italy, Department of Econometrics\nDivision Mathematical Statistics and Econometrics\n\n\n\n1991-1992 | Bergische Universität Wuppertal, Chair of Business Statistics (C2)\n\n\n\n1992-1994 | IBM Heidelberg Science Center, Institute for Supercomputing & Applied Mathematics\n\n\n\n1994 | IBM Heidelberg Science Center, Institute for Supercomputing & Applied Mathematics\n\n\n\nSince 1994 | Catholic University of Eichstätt-Ingolstadt\nHolder of the Chair of Statistics and Quantitative Methods\n2012-2014: Vice President for Studies and Teaching"
+  },
+  {
+    "objectID": "cv-en.html#research-areas",
+    "href": "cv-en.html#research-areas",
+    "title": "Curriculum Vitae & Competencies",
+    "section": "",
+    "text": "Current Research Areas:\n\nStatistical Forecasting Methods (Early Warning Systems, Forecast Evaluation, Sales Forecasting) and Data Mining\nForecasting Methods for Sporadic Demand Patterns for Inventory Management and Spare Parts Supply\nForecasting of Prices and Sales of Consumer Goods and Commodities (including Agricultural Commodities)\nComputational Statistics, Software Development with R, Data Science, Big Data\nEconomic and Social Statistics, Statistical Models for Sociological and Microeconometric Applications\nMachine Learning Methods, Rule-based Expert Systems\nProgramming of Algorithms (Statistics & AI)\nDemand Forecasting in Supply Chain Management\n\n\n\n📚 View All Publications →"
+  },
+  {
+    "objectID": "cv-en.html#ongoing-projects",
+    "href": "cv-en.html#ongoing-projects",
+    "title": "Curriculum Vitae & Competencies",
+    "section": "",
+    "text": "Real-time Monitoring of Consumer Goods Markets Using Automated Web Data Mining\nForecasting and Evaluation of Sporadic Demands\nDevelopment of Leading Indicators for the Service Sector: Forecasting and Evaluation\nAutomatic Forecasting and Monitoring of Large Price Time Series Data Bases"
+  },
+  {
+    "objectID": "cv-en.html#professional-experience",
+    "href": "cv-en.html#professional-experience",
+    "title": "Curriculum Vitae & Competencies",
+    "section": "",
+    "text": "Decades of experience in applying statistical methods in various industries (industry, retail, banking, public sector, etc.) and application areas (demand forecasting, supply chain management, planning, etc.)\nBroad and deep knowledge of statistical methods with a focus on statistical forecasting methods, time series analysis, as well as data mining and data science methods including machine learning\nExtensive experience in developing and implementing forecasting and data analysis algorithms\nExtensive practical experience in computer-based data analysis\nSolid knowledge of selected AI methods (expert systems, machine learning, etc.)\nA good sense of whether methods work or not"
+  },
+  {
+    "objectID": "cv-en.html#it-competencies",
+    "href": "cv-en.html#it-competencies",
+    "title": "Curriculum Vitae & Competencies",
+    "section": "",
+    "text": "Focus in the last two decades:\nR and RMarkdown/Quarto with the RStudio IDE as primary software tools. Using R libraries R-Base, Tidyverse (including ggplot2) and ML libraries such as mlr and keras (primarily under Windows or in the cloud). Occasionally supplemented by Python, mySQL and LaTeX.\nIntensive use of numerous software systems since 1977:\n\nOperating Systems: VM/CMS, AIX, Linux, Windows\nProgramming Languages: Fortran77, GAUSS, APL2, Ox, MATLAB, S-Plus, R, Python\nDatabases: mySQL and various others\nMarkup Languages: Markdown, Bookmaster, LaTeX\nOffice Tools: MS-Office, LibreOffice\nDedicated Systems in SCM"
+  },
+  {
+    "objectID": "cv-en.html#memberships",
+    "href": "cv-en.html#memberships",
+    "title": "Curriculum Vitae & Competencies",
+    "section": "",
+    "text": "Head of the Forecasting Methods Working Group (2006-2015)\n\n\n\nAssociate Editor of Foresight Journal (2006-2014)\n\n\n\nMember"
+  },
+  {
+    "objectID": "cv-en.html#expert-review-activities",
+    "href": "cv-en.html#expert-review-activities",
+    "title": "Curriculum Vitae & Competencies",
+    "section": "",
+    "text": "Numerous scientific reviews parallel to academic activities\n\n\n\nForesight: The International Journal of Applied Forecasting Reviewing manuscripts for the official journal of the International Institute of Forecasters\nGOR Conference Reviewing contributions for the GOR conference proceedings\nDFG (German Research Foundation) Reviewing various DFG grant applications\nGerman National Academic Foundation Reviewing scholarships for students and doctoral candidates\nVarious Universities Several comparative reviews in the context of professorship appointments as well as reviews for habilitation procedures"
+  },
+  {
+    "objectID": "consulting/index-en.html",
+    "href": "consulting/index-en.html",
+    "title": "Practice Projects",
+    "section": "",
+    "text": "Please enter password:\n    \n    \n    OK"
+  },
+  {
+    "objectID": "consulting/index-en.html#focus-areas",
+    "href": "consulting/index-en.html#focus-areas",
+    "title": "Practice Projects",
+    "section": "Focus Areas",
+    "text": "Focus Areas\n\n\nDemand Forecasting\nDemand forecasting for various product categories and markets. Selection and implementation of optimal forecasting methods for specific requirements.\n\n\nSupply Chain Management\nOptimization of planning and forecasting systems along the entire supply chain. Inventory management models and stock management.\n\n\nData Mining & Machine Learning\nApplication of modern data mining methods and machine learning procedures to solve complex business problems.\n\n\nStatistical Forecasting Methods\nEvaluation and implementation of statistical forecasting methods. Automated forecasting systems and monitoring."
+  },
+  {
+    "objectID": "consulting/index-en.html#industry-experience",
+    "href": "consulting/index-en.html#industry-experience",
+    "title": "Practice Projects",
+    "section": "Industry Experience",
+    "text": "Industry Experience\n\n\nSoftware Companies\nEvaluation of commercial planning and forecasting systems. Methodological consulting in the development of statistical software solutions.\n\n\nIndustry\nDemand forecasting for production planning and control. Supply chain optimization. Inventory models.\n\n\nRetail\nPrice forecasting and price change monitoring. Demand forecasting in retail. Consumer Goods Markets Analysis.\n\n\nBanking\nVolatility forecasting. Time series analysis for financial data. Risk management models.\n\n\nPublic Sector\nData analysis for public institutions. Extrapolations, design of monitoring methods."
+  },
+  {
+    "objectID": "consulting/index-en.html#methodological-expertise",
+    "href": "consulting/index-en.html#methodological-expertise",
+    "title": "Practice Projects",
+    "section": "Methodological Expertise",
+    "text": "Methodological Expertise\n\n\nStatistical Forecasting Methods - ARIMA/SARIMA Models - Exponential Smoothing - Box-Jenkins Methodology - Automatic Model Selection\n\n\nData Mining & Machine Learning - Random Forests - Data Mining Algorithms - Machine Learning Methods - Pattern Recognition\n\n\nMonitoring & Diagnostics - Outlier Diagnostics - Process Change Diagnostics - Model Monitoring - Threshold Analyses\n\n\nSoftware Competence - R & RStudio (Tidyverse, ggplot2, mlr, keras) - Python - GAUSS, MATLAB, S-Plus - mySQL, Databases"
+  },
+  {
+    "objectID": "consulting/index-en.html#project-examples",
+    "href": "consulting/index-en.html#project-examples",
+    "title": "Practice Projects",
+    "section": "Project Examples",
+    "text": "Project Examples\nSelection: 4 of approx. 50 projects\n\n\nPrice Monitoring for Consumer Electronics\nChallenge: Optimization of Purchase Timing Decisions Solution: Time Series Event Forecasting with Random Forests Result: Predictive Monitoring for Price Forecasting\n\n\nDemand Forecasting in Retail\nChallenge: Sporadic Demand Patterns Solution: Special Forecasting Methods for Sporadic Series Result: Improved Inventory Planning\n\n\nVolatility Forecasting for Financial Data\nChallenge: High-Frequency Volatility Shocks Solution: Real-time Monitoring with Textual Information Result: Early Warning System for Volatility Jumps\n\n\nCOVID-19 Lockdown Effects\nChallenge: Analysis of Net Effects on Demand Solution: Time Series Analysis with Trend, Cycles, Seasonality Result: Quantification of Lockdown Impacts"
+  },
+  {
+    "objectID": "consulting/index-en.html#period-of-activity",
+    "href": "consulting/index-en.html#period-of-activity",
+    "title": "Practice Projects",
+    "section": "Period of Activity",
+    "text": "Period of Activity\n\n\n1989-1994\nIBM Projects in the Areas of Forecasting Systems, Warehouse Location Systems, Route Planners and Index Tracking\nApplied Science & Commercial Software Development\n\n\n1994-2023\nApproved Secondary Activity During Active Time as Professor at KU Eichstätt-Ingolstadt\nNumerous scientific expert reviews parallel to academic activities\n\n\nSince 2023\nContinuation After Retirement\nFull-time focus on consulting and expert review activities"
+  },
+  {
+    "objectID": "consulting/index-en.html#contact-for-inquiries",
+    "href": "consulting/index-en.html#contact-for-inquiries",
+    "title": "Practice Projects",
+    "section": "Contact for Inquiries",
+    "text": "Contact for Inquiries\n\n\n📧 Email: ulrich.kuesters@t-online.de\n\n\n🔗 LinkedIn: linkedin.com/in/ulrich-küsters-a884a3271/\n\n\n📍 Location: 85049 Ingolstadt\n\n\n\n\nInterested in Collaboration?\nProf. Küsters is available for consulting inquiries and questions about specific projects."
+  },
+  {
+    "objectID": "dissertations/index-en.html",
+    "href": "dissertations/index-en.html",
+    "title": "Supervised Dissertations",
+    "section": "",
+    "text": "Number: 13 Dissertations (1999-2021)\nAll dissertations were supervised as First Supervisor at the Chair of Statistics and Quantitative Methods, KU Eichstätt-Ingolstadt. The dissertation topics were also the research focus of the chair in the last 4-6 years before completion - hence the partial similarities of the topics.\nNote: This list contains all dissertations supervised by Prof. Dr. Ulrich Küsters as First Supervisor that are available in the publication server edoc.ku.de or are available as printed publications. The dissertations listed here cover the period 1999-2021. There are further dissertations from before 2011 that are not recorded in edoc.ku.de due to lack of digitization. In addition, there are around 25 dissertations from marketing, business information systems, production economics, supply chain management and financial economics, for which Prof. Küsters acted as Second Supervisor."
+  },
+  {
+    "objectID": "dissertations/index-en.html#section",
+    "href": "dissertations/index-en.html#section",
+    "title": "Supervised Dissertations",
+    "section": "1999",
+    "text": "1999\n\nAutomatische Prognosen mit saisonalen Box-Jenkins-Modellen\nJens Peter Steffen\n1999\nISBN: 3-933342-40-6 📄 eDoc-Link"
+  },
+  {
+    "objectID": "dissertations/index-en.html#section-1",
+    "href": "dissertations/index-en.html#section-1",
+    "title": "Supervised Dissertations",
+    "section": "2000",
+    "text": "2000\n\nTheorie, Implementation und Evaluation bayesianischer Strukturkomponentenmodelle\nChristoph Kalinowski\n2000\nISBN: 3-8265-7929-1 Publisher: Shaker Verlag, Aachen Series: Berichte aus der Betriebswirtschaft 📄 eDoc-Link"
+  },
+  {
+    "objectID": "dissertations/index-en.html#section-2",
+    "href": "dissertations/index-en.html#section-2",
+    "title": "Supervised Dissertations",
+    "section": "2003",
+    "text": "2003\n\nMetrische Regressoren in exponentiellen Glättungsmodellen\nMichael Bell\n2003\nISBN: 978-3-89936-149-0 Publisher: Josef Eul Verlag, Köln Series: Quantitative Ökonomie"
+  },
+  {
+    "objectID": "dissertations/index-en.html#section-3",
+    "href": "dissertations/index-en.html#section-3",
+    "title": "Supervised Dissertations",
+    "section": "2006",
+    "text": "2006\n\nPrognosen in Produkthierarchien\nOliver Vogt\n2006\nISBN: 978-3-89936-546-7 Publisher: Josef Eul Verlag, Köln Series: Quantitative Ökonomie ; 149 📄 eDoc-Link\n\n\nDie Re-Analyse von Monitor-Schwellenwerten und die Entwicklung ARIMA-basierter Monitore für die exponentielle Glättung\nClaudia Becker\n2006\nISBN: 978-3-8322-5480-3 Publisher: Shaker Verlag, Aachen Series: Berichte aus der Betriebswirtschaft 📄 eDoc-Link"
+  },
+  {
+    "objectID": "dissertations/index-en.html#section-4",
+    "href": "dissertations/index-en.html#section-4",
+    "title": "Supervised Dissertations",
+    "section": "2010",
+    "text": "2010\n\nKurzfristige Prognose von Tageszeitreihen mit Kalendereffekten\nStephan Scholze\n2010\nISBN: 978-3-8300-5498-2 Publisher: Josef Eul Verlag, Köln Series: Quantitative Ökonomie 📄 eDoc-Link\n\n\nNeuproduktprognose mit Wachstumskurvenmodellen: Prognoseprozess, Modellauswahl und Schätzung\nTobias Wintz\n2010\nISBN: 978-3-8300-5499-9 Publisher: Josef Eul Verlag, Köln Series: Quantitative Ökonomie 📄 eDoc-Link"
+  },
+  {
+    "objectID": "dissertations/index-en.html#section-5",
+    "href": "dissertations/index-en.html#section-5",
+    "title": "Supervised Dissertations",
+    "section": "2015",
+    "text": "2015\n\nForecasting High-Frequency Volatility Shocks\nHolger Kömm\n2015\nISBN: 978-3-658-12595-0 Publisher: Springer Gabler, Wiesbaden 📄 eDoc-Link"
+  },
+  {
+    "objectID": "dissertations/index-en.html#section-6",
+    "href": "dissertations/index-en.html#section-6",
+    "title": "Supervised Dissertations",
+    "section": "2016",
+    "text": "2016\n\nPrognose sporadischer Nachfragen: ein Verfahrensvergleich\nJan Speckenbach\n2016\nISBN: 978-3-8441-0496-7 Publisher: Josef Eul Verlag, Köln Series: Quantitative Ökonomie 📄 eDoc-Link\n\n\nMultivariate Modellierung, Prognose und Evaluation sporadischer Nachfragezeitreihen\nEkaterina Nieberle\n2016\nISBN: 978-3-8441-0462-2 Publisher: Josef Eul Verlag, Köln Series: Quantitative Ökonomie 📄 eDoc-Link"
+  },
+  {
+    "objectID": "dissertations/index-en.html#section-7",
+    "href": "dissertations/index-en.html#section-7",
+    "title": "Supervised Dissertations",
+    "section": "2019",
+    "text": "2019\n\nForecasting price decline events for consumer goods\nBenjamin Buchwitz\n2019\nURN: urn:nbn:de:bvb:824-opus4-5217 📄 eDoc-Link\n\n\nKonjunkturzyklen und -indikatoren für den Dienstleistungssektor in Deutschland\nKai Nosbüsch\n2019\nURN: urn:nbn:de:bvb:824-opus4-5221 📄 eDoc-Link"
+  },
+  {
+    "objectID": "dissertations/index-en.html#section-8",
+    "href": "dissertations/index-en.html#section-8",
+    "title": "Supervised Dissertations",
+    "section": "2021",
+    "text": "2021\n\nAdvancing price comparison sites by forecasting prices of consumer goods\nAnne Falkenberg\n2021\nURN: urn:nbn:de:bvb:824-opus4-7340 📄 eDoc-Link\n\n\n\n\nNote: This list contains all dissertations supervised by Prof. Dr. Ulrich Küsters as First Supervisor that are available in the publication server edoc.ku.de.\nSources: edoc.ku.de - Publication Server"
+  },
+  {
+    "objectID": "publications/books-en.html",
+    "href": "publications/books-en.html",
+    "title": "Books & Monographs",
+    "section": "",
+    "text": "Röding, Michael; Küsters, Ulrich; Arminger, Gerhard\nKöln und Wuppertal: Zentralarchiv für empirische Sozialforschung Köln and Bergische Universität Wuppertal, Department of Business Administration, 1985\nType: Program Description"
+  },
+  {
+    "objectID": "publications/books-en.html#section",
+    "href": "publications/books-en.html#section",
+    "title": "Books & Monographs",
+    "section": "",
+    "text": "Röding, Michael; Küsters, Ulrich; Arminger, Gerhard\nKöln und Wuppertal: Zentralarchiv für empirische Sozialforschung Köln and Bergische Universität Wuppertal, Department of Business Administration, 1985\nType: Program Description"
+  },
+  {
+    "objectID": "publications/books-en.html#section-1",
+    "href": "publications/books-en.html#section-1",
+    "title": "Books & Monographs",
+    "section": "1987",
+    "text": "1987\n\n\n\n\nStatistische Verfahren zur Analyse qualitativer Variablen\nArminger, Gerhard; Küsters, Ulrich\nBergisch Gladbach: Mainz Verlag, 1987, 197 pp. (Research Reports of the Federal Institute for Road Research)\nISBN: 3-922565-35-8 Type: Research Report\n:::\n\n\n\n\n\nHierarchische Mittelwert- und Kovarianzstrukturmodelle mit nichtmetrischen endogenen Variablen\nKüsters, Ulrich\nHeidelberg: Physica-Verlag, 1987, XI, 112 pp. (Works on Applied Statistics, 31)\nISBN: 3-7908-0388-X Type: PhD Thesis"
+  },
+  {
+    "objectID": "publications/books-en.html#section-2",
+    "href": "publications/books-en.html#section-2",
+    "title": "Books & Monographs",
+    "section": "1989",
+    "text": "1989\n\n\n\n\nProgrammieren in GAUSS: Eine Einführung in das Programmieren statistischer und numerischer Algorithmen\nKüsters, Ulrich; Arminger, Gerhard\nStuttgart: Gustav Fischer Verlag, 1989, 315 pp.\nISBN: 3-437-30016-4 Type: Academic Book"
+  },
+  {
+    "objectID": "publications/books-en.html#section-3",
+    "href": "publications/books-en.html#section-3",
+    "title": "Books & Monographs",
+    "section": "1992",
+    "text": "1992\n\n\n\n\nEntwicklung von regelbasierten Expertensystemen in APL2\nKüsters, Ulrich\nHeidelberg: Physica-Verlag, 1992, 238 pp. (Contributions to Business Information Systems, 2)\nISBN: 3790805890 Type: Habilitation Thesis"
+  },
+  {
+    "objectID": "publications/books-en.html#section-4",
+    "href": "publications/books-en.html#section-4",
+    "title": "Books & Monographs",
+    "section": "1996",
+    "text": "1996\n\n\n\n\nSubjektive Interventionen und Prozeßänderungsdiagnostik in bayesianischen Prognosemodellen\nKüsters, Ulrich\nWolnzach: Kastner Verlag, 1996, 45 pp.\nType: Eichstätt University Publication"
+  },
+  {
+    "objectID": "publications/books-en.html#section-5",
+    "href": "publications/books-en.html#section-5",
+    "title": "Books & Monographs",
+    "section": "1999",
+    "text": "1999\n\n\n\n\nThe Forecast Report: a Comparative Survey of Commercial Forecasting Systems\nKüsters, Ulrich; Bell, Michael\nHöhenkirchen; Brookline: IT Research GmbH, 1999, 644 pp.\nISBN: 3-933030-15-3 Type: Research Report"
+  },
+  {
+    "objectID": "publications/books-en.html#section-6",
+    "href": "publications/books-en.html#section-6",
+    "title": "Books & Monographs",
+    "section": "2001",
+    "text": "2001\n\n\n\n\nHandbuch Data Mining im Marketing: knowledge discovery in marketing databases\nHippner, Hajo; Küsters, Ulrich; Meyer, Matthias; Wilde, Klaus D. (Eds.)\nBraunschweig: Vieweg, 2001, 1042 pp.\nISBN: 3-528-05713-0 Type: Edited Collection"
+  },
+  {
+    "objectID": "publications/books-en.html#bibtex-export",
+    "href": "publications/books-en.html#bibtex-export",
+    "title": "Books & Monographs",
+    "section": "BiBTeX Export",
+    "text": "BiBTeX Export\n\n\nAll BiBTeX entries for download:\n📄 BiBTeX Books (All Entries)\n\n\n\n\n📚 All Publication Categories →"
+  },
+  {
+    "objectID": "publications/index-en.html",
+    "href": "publications/index-en.html",
+    "title": "Publications",
+    "section": "",
+    "text": "View Books →\n\n\n\nView Contributions →"
+  },
+  {
+    "objectID": "publications/index-en.html#books-monographs",
+    "href": "publications/index-en.html#books-monographs",
+    "title": "Publications",
+    "section": "",
+    "text": "View Books →"
+  },
+  {
+    "objectID": "publications/index-en.html#contributions-to-journals-books-and-conferences",
+    "href": "publications/index-en.html#contributions-to-journals-books-and-conferences",
+    "title": "Publications",
+    "section": "",
+    "text": "View Contributions →"
+  },
+  {
+    "objectID": "self-administration-en.html",
+    "href": "self-administration-en.html",
+    "title": "University Administration",
+    "section": "",
+    "text": "During my tenure at the Catholic University of Eichstätt-Ingolstadt, I was active in numerous committees and commissions of academic self-administration."
+  },
+  {
+    "objectID": "self-administration-en.html#university-leadership",
+    "href": "self-administration-en.html#university-leadership",
+    "title": "University Administration",
+    "section": "University Leadership",
+    "text": "University Leadership\n\nVice President for Studies and Teaching from 2012-2014"
+  },
+  {
+    "objectID": "self-administration-en.html#governing-bodies",
+    "href": "self-administration-en.html#governing-bodies",
+    "title": "University Administration",
+    "section": "Governing Bodies",
+    "text": "Governing Bodies\n\nMember of the Faculty Council (1997-1999, 2003-2005)\nMember of the Assembly (1995-1997)\nAdvisory Member of the Senate (2012-2014)\nMember of the Senate (2017-2019)"
+  },
+  {
+    "objectID": "self-administration-en.html#appointment-committees-incomplete",
+    "href": "self-administration-en.html#appointment-committees-incomplete",
+    "title": "University Administration",
+    "section": "Appointment Committees (Incomplete)",
+    "text": "Appointment Committees (Incomplete)\n\nAppointment Committee Business Information Systems (W1 with tenure track W3, Committee Chair)\nAppointment Committee Empirical Social Research (W3)\nAppointment Committee for W3 Professorship for ABWL and Business Information Systems\nAppointment Committee for W3 Professorship for Economics, especially Financial Sciences\nFour Appointment Committees for filling C4 and C3 Professorships for Computer Science and Statistics at the MGF in Eichstätt\nTwo Appointment Committees at the University of Augsburg for filling W2 and W3 Professorships in Quantitative Business Administration and Statistics and Econometrics\nTwo Appointment Committees for W3 Professorships for Production Economics\nAppointment Committee Junior Professorship (W1) Ethics Didactics\nAppointment Committee for W3 Professorship Modern and Contemporary History\nCommission for filling the position of University Computing Center Director"
+  },
+  {
+    "objectID": "self-administration-en.html#space-commission",
+    "href": "self-administration-en.html#space-commission",
+    "title": "University Administration",
+    "section": "Space Commission",
+    "text": "Space Commission\n\nChair of the Space Commission for Space Allocation at the School of Business, Ingolstadt until 2012 and then again from 2015"
+  },
+  {
+    "objectID": "self-administration-en.html#study-commissions",
+    "href": "self-administration-en.html#study-commissions",
+    "title": "University Administration",
+    "section": "Study Commissions",
+    "text": "Study Commissions\n\nStudy Applicant Selection Commission (since 1998, approx. 3-5 days annually)\nStudy Fees Commission\nWFI Talent Platform Commission\nMS Commission (Study Focus Management Science)\nBachelor and Master Commissions (since 2002)\nSpeaker of the Business Education Commission (2010/11, currently suspended)"
+  },
+  {
+    "objectID": "self-administration-en.html#examination-committee",
+    "href": "self-administration-en.html#examination-committee",
+    "title": "University Administration",
+    "section": "Examination Committee",
+    "text": "Examination Committee\n\nMember (1995-2002)\nDeputy Chair (until autumn 1999)"
+  },
+  {
+    "objectID": "self-administration-en.html#teaching-evaluation",
+    "href": "self-administration-en.html#teaching-evaluation",
+    "title": "University Administration",
+    "section": "Teaching Evaluation",
+    "text": "Teaching Evaluation\n\nFaculty Commissioner for Faculty-Internal Evaluation of All Events, Chairs and Operating Units (Library, Computing Center, Administration) of the School of Business, Ingolstadt (2001-2008). Evaluation is used in the WFI as a basis for performance and workload-oriented resource allocation."
+  },
+  {
+    "objectID": "self-administration-en.html#partnerships-and-study-abroad",
+    "href": "self-administration-en.html#partnerships-and-study-abroad",
+    "title": "University Administration",
+    "section": "Partnerships and Study Abroad",
+    "text": "Partnerships and Study Abroad\n\nFirst Faculty Commissioner for Study Abroad Programs at the KUE/WFI (1994-1997)\nMember of the Commission for Selecting International Students (since 1995)"
+  },
+  {
+    "objectID": "self-administration-en.html#other-committees",
+    "href": "self-administration-en.html#other-committees",
+    "title": "University Administration",
+    "section": "Other Committees",
+    "text": "Other Committees\n\nIBA Commission (Study Focus International Business Administration, 1996-1998)\nIT Commission\nCommission for Central Facilities (Language Center, Library, University Computing Center)\nIT Advisory Board\nLibrary Commissioner at the WFI\nBudget Commission\nMultimedia Commission\nCommission for Recording Computing Center Load\nWFI EQUIS Certification Commission"
+  },
+  {
+    "objectID": "self-administration-en.html#university-tasks",
+    "href": "self-administration-en.html#university-tasks",
+    "title": "University Administration",
+    "section": "University Tasks",
+    "text": "University Tasks\n\nPreparation of various faculty-internal and university capacity calculations\n\n\n📚 Back to Home →"
+  }
+]

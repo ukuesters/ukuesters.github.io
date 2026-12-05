@@ -1,0 +1,29 @@
+---
+title: "Publications"
+toc: true
+toc-title: "On this page"
+toc-depth: 2
+css-classes: publications-index
+page-layout: full
+page-footer:
+  border: true
+  center: |
+    © 2026 Prof. Dr. Ulrich Küsters |
+    [Email](mailto:ulrich.kuesters@ku.de) |
+    [LinkedIn](https://www.linkedin.com/in/ulrich-küsters-a884a3271/) |
+    [Imprint](impressum-EN.html)
+---
+
+::: {.pub-categories}
+::: {.category}
+## Books & Monographs
+
+[View Books →](books-EN.qmd)
+:::
+
+::: {.category}
+## Contributions to Journals, Books, Conferences and Working Papers
+
+[View Contributions →](contributions-EN.qmd)
+:::
+:::

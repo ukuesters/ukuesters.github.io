@@ -1,0 +1,18 @@
+﻿# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Passwort-geschÃ¼tzte Seiten (werden verschlÃ¼sselt committed)
+# consulting/*.html.enc

@@ -1,0 +1,1120 @@
+﻿<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="de" xml:lang="de"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Supervised Dissertations – Prof. Dr. Ulrich Küsters</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-dfda93b6c191616cfa053fd489a7f335.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Keine Treffer",
+    "search-matching-documents-text": "Treffer",
+    "search-copy-link-title": "Link in die Suche kopieren",
+    "search-hide-matches-text": "Zusätzliche Treffer verbergen",
+    "search-more-match-text": "weitere Treffer in diesem Dokument",
+    "search-more-matches-text": "weitere Treffer in diesem Dokument",
+    "search-clear-button-title": "Zurücksetzen",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Abbrechen",
+    "search-submit-button-title": "Abschicken",
+    "search-label": "Suchen"
+  }
+}</script>
+<script>
+// Language Toggle Script for Quarto Multi-Language Site
+document.addEventListener('DOMContentLoaded', function() {
+  addLanguageFlagToTitle();
+  updateNavbarTextsAndLinks();
+  addLanguageToggleToNavbar();
+});
+
+function addLanguageToggleToNavbar() {
+  const navbarNav = document.querySelector('.navbar-nav');
+  if (!navbarNav) return;
+  
+  // Check if toggle already exists
+  if (document.getElementById('lang-toggle-btn')) return;
+  
+  const path = window.location.pathname;
+  const isEnglish = path.includes('-EN');
+  
+  // Create toggle button
+  const toggleBtn = document.createElement('a');
+  toggleBtn.id = 'lang-toggle-btn';
+  toggleBtn.className = 'nav-link';
+  toggleBtn.href = '#';
+  toggleBtn.style.fontWeight = 'bold';
+  toggleBtn.style.cursor = 'pointer';
+  toggleBtn.style.marginLeft = '1rem';
+  toggleBtn.style.padding = '0.5rem 1rem';
+  toggleBtn.style.borderRadius = '6px';
+  toggleBtn.style.transition = 'all 0.3s ease';
+  toggleBtn.style.display = 'inline-flex';
+  toggleBtn.style.alignItems = 'center';
+  toggleBtn.style.verticalAlign = 'middle';
+  
+  toggleBtn.innerHTML = isEnglish ? '🇩🇪 DE' : '🇬🇧 EN';
+  
+  toggleBtn.addEventListener('click', function(e) {
+    e.preventDefault();
+    switchLanguage();
+  });
+  
+  // Add to navbar
+  const lastLi = navbarNav.querySelector('li:last-child');
+  if (lastLi) {
+    const newLi = document.createElement('li');
+    newLi.className = 'nav-item';
+    newLi.style.display = 'inline-flex';
+    newLi.style.alignItems = 'center';
+    newLi.appendChild(toggleBtn);
+    lastLi.parentNode.insertBefore(newLi, lastLi.nextSibling);
+  }
+}
+
+function updateNavbarTextsAndLinks() {
+  const path = window.location.pathname;
+  const isEnglish = path.includes('-EN');
+  
+  const siteIndex = path.indexOf('/_site/');
+  if (siteIndex === -1) return;
+  
+  const relativeToSite = path.substring(siteIndex + 7);
+  const lastSlash = relativeToSite.lastIndexOf('/');
+  const currentDir = lastSlash > 0 ? relativeToSite.substring(0, lastSlash) : '';
+  const depth = currentDir ? currentDir.split('/').length : 0;
+  
+  let relativePrefix = './';
+  for (let i = 0; i < depth; i++) {
+    relativePrefix += '../';
+  }
+  
+  // Update footer Impressum/Imprint link (for ALL pages - DE and EN)
+  const footerLinks = document.querySelectorAll('.nav-footer-center a, .page-footer a');
+  footerLinks.forEach(link => {
+    const linkText = link.textContent.trim();
+    if (linkText === 'Impressum') {
+      link.setAttribute('href', relativePrefix + 'impressum-DE.html');
+    } else if (linkText === 'Imprint') {
+      link.setAttribute('href', relativePrefix + 'impressum-EN.html');
+    }
+  });
+  
+  // Only update navbar translations for English pages
+  if (!isEnglish) return;
+  
+  const linkTranslations = {
+    'Start': { text: 'Home', href: relativePrefix + 'index-EN.html' },
+    'Über mich': { text: 'About Me', href: relativePrefix + 'cv-EN.html' },
+    'Arbeitsschwerpunkte': { text: 'Research Areas', href: relativePrefix + 'research/index-EN.html' },
+    'Publikationen': { text: 'Publications', href: relativePrefix + 'publications/index-EN.html' },
+    'Dissertationen': { text: 'Dissertations', href: relativePrefix + 'dissertations/index-EN.html' },
+    'Lehre': { text: 'Teaching', href: relativePrefix + 'teaching/index-EN.html' },
+    'Selbstverwaltung': { text: 'University Administration', href: relativePrefix + 'self-administration-EN.html' },
+    'Praxis': { text: 'Practice', href: relativePrefix + 'consulting/index-EN.html' }
+  };
+  
+  const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
+  navLinks.forEach(link => {
+    const menuTextSpan = link.querySelector('.menu-text');
+    if (menuTextSpan) {
+      const currentText = menuTextSpan.textContent.trim();
+      if (linkTranslations[currentText]) {
+        menuTextSpan.textContent = linkTranslations[currentText].text;
+        link.setAttribute('href', linkTranslations[currentText].href);
+      }
+    }
+  });
+}
+
+function addLanguageFlagToTitle() {
+  const navbarBrand = document.querySelector('.navbar-brand');
+  if (!navbarBrand) return;
+  if (document.querySelector('.lang-flag-indicator')) return;
+  
+  const path = window.location.pathname;
+  const isEnglish = path.includes('-EN');
+  
+  const flagSpan = document.createElement('span');
+  flagSpan.className = 'lang-flag-indicator';
+  flagSpan.innerHTML = isEnglish ? '🇬🇧' : '🇩🇪';
+  flagSpan.style.marginRight = '0.5rem';
+  flagSpan.style.fontSize = '1.2em';
+  flagSpan.style.pointerEvents = 'none'; // Deaktivieren - nicht anklickbar
+  flagSpan.style.display = 'inline-flex';
+  flagSpan.style.alignItems = 'center';
+  flagSpan.style.verticalAlign = 'middle';
+  flagSpan.style.lineHeight = '1';
+  
+  navbarBrand.insertBefore(flagSpan, navbarBrand.firstChild);
+  
+  // Navbar-Brand-Text anpassen für bessere Ausrichtung
+  const brandText = navbarBrand.querySelector('.navbar-title');
+  if (brandText) {
+    brandText.style.display = 'inline-flex';
+    brandText.style.alignItems = 'center';
+    brandText.style.verticalAlign = 'middle';
+  }
+  
+  // Navbar-Brand-Link deaktivieren (kein Klick mehr möglich)
+  const brandLink = navbarBrand.querySelector('a');
+  if (brandLink) {
+    brandLink.removeAttribute('href');
+    brandLink.style.pointerEvents = 'none';
+    brandLink.style.cursor = 'default';
+    brandLink.style.display = 'flex';
+    brandLink.style.alignItems = 'center';
+    brandLink.style.gap = '0.5rem';
+  }
+}
+
+document.addEventListener('DOMContentLoaded', function() {
+  const toggleBtn = document.getElementById('lang-toggle');
+  if (!toggleBtn) return;
+  
+  const path = window.location.pathname;
+  const isEnglish = path.includes('-EN');
+  
+  toggleBtn.textContent = isEnglish ? '🇩🇪 DE' : '🇬🇧 EN';
+  
+  toggleBtn.addEventListener('click', function(e) {
+    e.preventDefault();
+    switchLanguage();
+  });
+});
+
+function switchLanguage() {
+  const path = window.location.pathname;
+  const filename = path.split('/').pop();
+  const dir = path.substring(0, path.lastIndexOf('/') + 1);
+  
+  // Nicht-sprachspezifische Dateien - keine Sprachwechsel
+  const nonLanguageSpecific = [
+    'GITHUB-PAGES-README.html',
+    'homepage-kuesters-genesis.html',
+    'QUICKSTART.html',
+    'total-protokoll.html'
+  ];
+  
+  if (nonLanguageSpecific.includes(filename)) {
+    // Für nicht-sprachspezifische Dateien: einfach auf derselben Seite bleiben
+    return;
+  }
+  
+  let newFilename;
+  if (filename.includes('-EN.html')) {
+    // English to German: index-EN.html → index-DE.html
+    newFilename = filename.replace('-EN.html', '-DE.html');
+  } else if (filename.includes('-DE.html')) {
+    // German to English: index-DE.html → index-EN.html
+    newFilename = filename.replace('-DE.html', '-EN.html');
+  } else if (filename.includes('.html')) {
+    // Fallback für Dateien ohne -DE/-EN Suffix
+    newFilename = filename.replace('.html', '-EN.html');
+  } else {
+    return;
+  }
+  
+  window.location.href = dir + newFilename;
+}
+</script>
+
+
+<link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+
+<body class="floating nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="#">
+    <span class="navbar-title">Prof.&nbsp;Dr.&nbsp;Ulrich Küsters</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Suchen"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Navigation umschalten" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index-DE.html"> 
+<span class="menu-text">Start</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../cv-DE.html"> 
+<span class="menu-text">Über mich</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../research/index-DE.html"> 
+<span class="menu-text">Arbeitsschwerpunkte</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../publications/index-DE.html"> 
+<span class="menu-text">Publikationen</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../dissertations/index-DE.html"> 
+<span class="menu-text">Dissertationen</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../teaching/index-DE.html"> 
+<span class="menu-text">Lehre</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../self-administration-DE.html"> 
+<span class="menu-text">Selbstverwaltung</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../consulting/index-DE.html"> 
+<span class="menu-text">Praxis</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#primary-supervisor-dissertations" id="toc-primary-supervisor-dissertations" class="nav-link active" data-scroll-target="#primary-supervisor-dissertations">Primary Supervisor Dissertations</a></li>
+  <li><a href="#second-supervisor-dissertations" id="toc-second-supervisor-dissertations" class="nav-link" data-scroll-target="#second-supervisor-dissertations">Second Supervisor Dissertations</a></li>
+  <li><a href="#habilitations" id="toc-habilitations" class="nav-link" data-scroll-target="#habilitations">Habilitations</a></li>
+  </ul>
+</nav>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Supervised Dissertations</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="intro">
+<p>Prof.&nbsp;Dr.&nbsp;Ulrich Küsters supervised 13 dissertations as a primary supervisor and 23 dissertations as second supervisor. The subject areas of the dissertations supervised as a primary supervisor were also research focuses of the Chair of Statistics in the last 4-6 years before completion.</p>
+<p>The topics of the 23 dissertations as well as habilitations co-supervised as second supervisor, however, come from various disciplines such as marketing, business informatics, production management, supply chain management and financial economics.</p>
+</div>
+<hr>
+<section id="primary-supervisor-dissertations" class="level2">
+<h2 class="anchored" data-anchor-id="primary-supervisor-dissertations">Primary Supervisor Dissertations</h2>
+<section id="section" class="level3">
+<h3 class="anchored" data-anchor-id="section">1999</h3>
+</section>
+<section id="automatische-prognosen-mit-saisonalen-box-jenkins-modellen" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="automatische-prognosen-mit-saisonalen-box-jenkins-modellen">Automatische Prognosen mit saisonalen Box-Jenkins-Modellen</h3>
+<p><strong>Jens Peter Steffen</strong></p>
+<p><em>1999</em></p>
+<p><strong>ISBN:</strong> 3-933342-40-6<br> <strong>Publisher:</strong> Josef Eul Verlag, Köln<br> <strong>Series:</strong> Quantitative Ökonomie<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Ulrich Küsters<br> <strong>Secondary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Johannes Schneider<br> <strong>Title in English:</strong> Automatic Forecasts with Seasonal Box-Jenkins Models<br> <a href="https://edoc.ku.de/id/eprint/7878/">📄 eDoc Link</a> | <a href="https://opac.ku.de/">📚 OPAC</a></p>
+</section>
+<hr>
+<section id="section-1" class="level3">
+<h3 class="anchored" data-anchor-id="section-1">2000</h3>
+</section>
+<section id="theorie-implementation-und-evaluation-bayesianischer-strukturkomponentenmodelle" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="theorie-implementation-und-evaluation-bayesianischer-strukturkomponentenmodelle">Theorie, Implementation und Evaluation bayesianischer Strukturkomponentenmodelle</h3>
+<p><strong>Christoph Kalinowski</strong></p>
+<p><em>2000</em></p>
+<p><strong>ISBN:</strong> 3-8265-7929-1<br> <strong>Publisher:</strong> Shaker Verlag, Aachen<br> <strong>Series:</strong> Berichte aus der Betriebswirtschaft<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Ulrich Küsters<br> <strong>Secondary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Klaus Wilde<br> <strong>Title in English:</strong> Theory, Implementation and Evaluation of Bayesian Structural Component Models<br> <a href="https://edoc.ku.de/id/eprint/7874/">📄 eDoc Link</a> | <a href="https://opac.ku.de/">📚 OPAC</a></p>
+</section>
+<hr>
+<section id="section-2" class="level3">
+<h3 class="anchored" data-anchor-id="section-2">2003</h3>
+</section>
+<section id="metrische-regressoren-in-exponentiellen-glättungsmodellen" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="metrische-regressoren-in-exponentiellen-glättungsmodellen">Metrische Regressoren in exponentiellen Glättungsmodellen</h3>
+<p><strong>Michael Bell</strong></p>
+<p><em>2003</em></p>
+<p><strong>ISBN:</strong> 978-3-89936-149-0<br> <strong>Publisher:</strong> Josef Eul Verlag, Köln<br> <strong>Series:</strong> Quantitative Ökonomie<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Ulrich Küsters<br> <strong>Secondary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Klaus Wilde<br> <strong>Title in English:</strong> Metric Regressors in Exponential Smoothing Models<br> <a href="https://edoc.ku.de/id/eprint/2154/">📄 eDoc Link</a> | <a href="https://opac.ku.de/">📚 OPAC</a></p>
+</section>
+<hr>
+<section id="section-3" class="level3">
+<h3 class="anchored" data-anchor-id="section-3">2006</h3>
+</section>
+<section id="prognosen-in-produkthierarchien" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="prognosen-in-produkthierarchien">Prognosen in Produkthierarchien</h3>
+<p><strong>Oliver Vogt</strong></p>
+<p><em>2006</em></p>
+<p><strong>ISBN:</strong> 978-3-89936-546-7<br> <strong>Publisher:</strong> Josef Eul Verlag, Köln<br> <strong>Series:</strong> Quantitative Ökonomie ; 149<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Ulrich Küsters<br> <strong>Secondary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Klaus Wilde<br> <strong>Title in English:</strong> Forecasts in Product Hierarchies<br> <a href="https://edoc.ku.de/id/eprint/2217/">📄 eDoc Link</a> | <a href="https://opac.ku.de/">📚 OPAC</a></p>
+</section>
+<section id="die-re-analyse-von-monitor-schwellenwerten-und-die-entwicklung-arima-basierter-monitore-für-die-exponentielle-glättung" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="die-re-analyse-von-monitor-schwellenwerten-und-die-entwicklung-arima-basierter-monitore-für-die-exponentielle-glättung">Die Re-Analyse von Monitor-Schwellenwerten und die Entwicklung ARIMA-basierter Monitore für die exponentielle Glättung</h3>
+<p><strong>Claudia Becker</strong></p>
+<p><em>2006</em></p>
+<p><strong>ISBN:</strong> 978-3-8322-5480-3<br> <strong>Publisher:</strong> Shaker Verlag, Aachen<br> <strong>Series:</strong> Berichte aus der Betriebswirtschaft<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Ulrich Küsters<br> <strong>Secondary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Heinrich Kuhn<br> <strong>Title in English:</strong> Re-Analysis of Monitor Threshold Values and Development of ARIMA-Based Monitors for Exponential Smoothing<br> <a href="https://edoc.ku.de/id/eprint/2153/">📄 eDoc Link</a> | <a href="https://opac.ku.de/">📚 OPAC</a></p>
+</section>
+<hr>
+<section id="section-4" class="level3">
+<h3 class="anchored" data-anchor-id="section-4">2010</h3>
+</section>
+<section id="kurzfristige-prognose-von-tageszeitreihen-mit-kalendereffekten" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="kurzfristige-prognose-von-tageszeitreihen-mit-kalendereffekten">Kurzfristige Prognose von Tageszeitreihen mit Kalendereffekten</h3>
+<p><strong>Stephan Scholze</strong></p>
+<p><em>2010</em></p>
+<p><strong>ISBN:</strong> 978-3-8300-5498-2<br> <strong>Publisher:</strong> Josef Eul Verlag, Köln<br> <strong>Series:</strong> Quantitative Ökonomie<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Ulrich Küsters<br> <strong>Secondary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Heinrich Kuhn<br> <strong>Title in English:</strong> Short-Term Forecasting of Daily Time Series with Calendar Effects<br> <a href="https://edoc.ku.de/id/eprint/6184/">📄 eDoc Link</a> | <a href="https://opac.ku.de/">📚 OPAC</a></p>
+</section>
+<section id="neuproduktprognose-mit-wachstumskurvenmodellen-prognoseprozess-modellauswahl-und-schätzung" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="neuproduktprognose-mit-wachstumskurvenmodellen-prognoseprozess-modellauswahl-und-schätzung">Neuproduktprognose mit Wachstumskurvenmodellen: Prognoseprozess, Modellauswahl und Schätzung</h3>
+<p><strong>Tobias Wintz</strong></p>
+<p><em>2010</em></p>
+<p><strong>ISBN:</strong> 978-3-8300-5499-9<br> <strong>Publisher:</strong> Josef Eul Verlag, Köln<br> <strong>Series:</strong> Quantitative Ökonomie<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Ulrich Küsters<br> <strong>Secondary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Klaus Wilde<br> <strong>Title in English:</strong> New Product Forecasting with Growth Curve Models: Forecasting Process, Model Selection and Estimation<br> <a href="https://edoc.ku.de/id/eprint/4088/">📄 eDoc Link</a> | <a href="https://opac.ku.de/">📚 OPAC</a></p>
+</section>
+<hr>
+<section id="section-5" class="level3">
+<h3 class="anchored" data-anchor-id="section-5">2015</h3>
+</section>
+<section id="forecasting-high-frequency-volatility-shocks" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="forecasting-high-frequency-volatility-shocks">Forecasting High-Frequency Volatility Shocks</h3>
+<p><strong>Holger Kömm</strong></p>
+<p><em>2015</em></p>
+<p><strong>ISBN:</strong> 978-3-658-12595-0<br> <strong>Publisher:</strong> Springer Gabler, Wiesbaden<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Ulrich Küsters<br> <strong>Secondary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Klaus Wilde<br> <a href="https://edoc.ku.de/id/eprint/17446/">📄 eDoc Link</a> | <a href="https://opac.ku.de/">📚 OPAC</a></p>
+</section>
+<hr>
+<section id="section-6" class="level3">
+<h3 class="anchored" data-anchor-id="section-6">2016</h3>
+</section>
+<section id="prognose-sporadischer-nachfragen-ein-verfahrensvergleich" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="prognose-sporadischer-nachfragen-ein-verfahrensvergleich">Prognose sporadischer Nachfragen: ein Verfahrensvergleich</h3>
+<p><strong>Jan Speckenbach</strong></p>
+<p><em>2016</em></p>
+<p><strong>ISBN:</strong> 978-3-8441-0496-7<br> <strong>Publisher:</strong> Josef Eul Verlag, Köln<br> <strong>Series:</strong> Quantitative Ökonomie<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Ulrich Küsters<br> <strong>Secondary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Heinrich Kuhn<br> <strong>Title in English:</strong> Forecasting Sporadic Demand: A Comparison of Methods<br> <a href="https://edoc.ku.de/id/eprint/18914/">📄 eDoc Link</a> | <a href="https://opac.ku.de/">📚 OPAC</a></p>
+</section>
+<section id="multivariate-modellierung-prognose-und-evaluation-sporadischer-nachfragezeitreihen" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="multivariate-modellierung-prognose-und-evaluation-sporadischer-nachfragezeitreihen">Multivariate Modellierung, Prognose und Evaluation sporadischer Nachfragezeitreihen</h3>
+<p><strong>Ekaterina Nieberle</strong></p>
+<p><em>2016</em></p>
+<p><strong>ISBN:</strong> 978-3-8441-0462-2<br> <strong>Publisher:</strong> Josef Eul Verlag, Köln<br> <strong>Series:</strong> Quantitative Ökonomie<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Ulrich Küsters<br> <strong>Secondary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Heinrich Kuhn<br> <strong>Title in English:</strong> Multivariate Modeling, Forecasting and Evaluation of Sporadic Demand Time Series<br> <a href="https://edoc.ku.de/id/eprint/18154/">📄 eDoc Link</a> | <a href="https://opac.ku.de/">📚 OPAC</a></p>
+</section>
+<hr>
+<section id="section-7" class="level3">
+<h3 class="anchored" data-anchor-id="section-7">2019</h3>
+</section>
+<section id="forecasting-price-decline-events-for-consumer-goods" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="forecasting-price-decline-events-for-consumer-goods">Forecasting Price Decline Events for Consumer Goods</h3>
+<p><strong>Benjamin Buchwitz</strong></p>
+<p><em>2019</em></p>
+<p><strong>URN:</strong> urn:nbn:de:bvb:824-opus4-5217<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Ulrich Küsters<br> <strong>Secondary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Thomas Setzer<br> <a href="https://edoc.ku.de/id/eprint/29504/">📄 eDoc Link</a> | <a href="https://opac.ku.de/">📚 OPAC</a></p>
+</section>
+<section id="konjunkturzyklen-und--indikatoren-für-den-dienstleistungssektor-in-deutschland" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="konjunkturzyklen-und--indikatoren-für-den-dienstleistungssektor-in-deutschland">Konjunkturzyklen und -indikatoren für den Dienstleistungssektor in Deutschland</h3>
+<p><strong>Kai Nosbüsch</strong></p>
+<p><em>2019</em></p>
+<p><strong>URN:</strong> urn:nbn:de:bvb:824-opus4-5221<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Ulrich Küsters<br> <strong>Secondary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Jörg Clostermann<br> <strong>Title in English:</strong> Business Cycles and Indicators for the Service Sector in Germany<br> <a href="https://edoc.ku.de/id/eprint/29502/">📄 eDoc Link</a> | <a href="https://opac.ku.de/">📚 OPAC</a></p>
+</section>
+<hr>
+<section id="section-8" class="level3">
+<h3 class="anchored" data-anchor-id="section-8">2021</h3>
+</section>
+<section id="advancing-price-comparison-sites-by-forecasting-prices-of-consumer-goods" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="advancing-price-comparison-sites-by-forecasting-prices-of-consumer-goods">Advancing Price Comparison Sites by Forecasting Prices of Consumer Goods</h3>
+<p><strong>Anne Falkenberg</strong></p>
+<p><em>2021</em></p>
+<p><strong>URN:</strong> urn:nbn:de:bvb:824-opus4-7340<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Ulrich Küsters<br> <strong>Secondary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Thomas Setzer<br> <a href="https://edoc.ku.de/id/eprint/29585/">📄 eDoc Link</a> | <a href="https://opac.ku.de/">📚 OPAC</a></p>
+</section>
+<hr>
+</section>
+<section id="second-supervisor-dissertations" class="level2">
+<h2 class="anchored" data-anchor-id="second-supervisor-dissertations">Second Supervisor Dissertations</h2>
+<p><strong>Number:</strong> 23 dissertations (1995-2017)</p>
+<p>From the areas of marketing, business informatics, production management, supply chain management and financial economics.</p>
+<section id="section-9" class="level3">
+<h3 class="anchored" data-anchor-id="section-9">1995</h3>
+</section>
+<section id="das-arbeitsangebot-verheirateter-männer-eine-theoretische-und-empirische-analyse" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="das-arbeitsangebot-verheirateter-männer-eine-theoretische-und-empirische-analyse">Das Arbeitsangebot verheirateter Männer: Eine theoretische und empirische Analyse</h3>
+<p><strong>Reinhard Weber</strong></p>
+<p><em>1995-03-01</em></p>
+<p><strong>ISBN:</strong> 978-3-631-49468-4<br> <strong>Publisher:</strong> Peter Lang GmbH, Frankfurt am Main<br> <strong>Series:</strong> Europäische Hochschulschriften ; 185<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Joachim Genosko<br> <strong>Secondary Reviewer:</strong> <strong>Prof.&nbsp;Dr.&nbsp;Ulrich Küsters</strong><br> <strong>Title in English:</strong> The Labor Supply of Married Men: A Theoretical and Empirical Analysis<br> <a href="https://opac.ku.de/">📚 OPAC</a></p>
+</section>
+<section id="section-10" class="level3">
+<h3 class="anchored" data-anchor-id="section-10">1997</h3>
+</section>
+<section id="erfolgsfaktoren-von-franchise-nehmern-unter-besonderer-berücksichtigung-der-kundenzufriedenheit-eine-empirische-analyse-am-beispiel-eines-franchise-systems" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="erfolgsfaktoren-von-franchise-nehmern-unter-besonderer-berücksichtigung-der-kundenzufriedenheit-eine-empirische-analyse-am-beispiel-eines-franchise-systems">Erfolgsfaktoren von Franchise-Nehmern unter besonderer Berücksichtigung der Kundenzufriedenheit: Eine empirische Analyse am Beispiel eines Franchise-Systems</h3>
+<p><strong>Markus Seidel</strong></p>
+<p><em>1997-02-07</em></p>
+<p><strong>ISBN:</strong> 978-3-631-31648-1<br> <strong>Publisher:</strong> Peter Lang GmbH, Frankfurt am Main<br> <strong>Series:</strong> Europäische Hochschulschriften ; 2109<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Bernd Stauss<br> <strong>Secondary Reviewer:</strong> <strong>Prof.&nbsp;Dr.&nbsp;Ulrich Küsters</strong><br> <strong>Title in English:</strong> Success Factors of Franchisees with Special Consideration of Customer Satisfaction: An Empirical Analysis Using the Example of a Franchise System<br> <a href="https://opac.ku.de/">📚 OPAC</a></p>
+</section>
+<section id="section-11" class="level3">
+<h3 class="anchored" data-anchor-id="section-11">1999</h3>
+</section>
+<section id="regionale-marketingbudgetierung-ansätze-zur-entscheidungsunterstützung" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="regionale-marketingbudgetierung-ansätze-zur-entscheidungsunterstützung">Regionale Marketingbudgetierung: Ansätze zur Entscheidungsunterstützung</h3>
+<p><strong>Matthias Meyer</strong></p>
+<p><em>1999-04-14</em></p>
+<p><strong>ISBN:</strong> 978-3-8244-0485-8<br> <strong>Publisher:</strong> Deutscher Universitätsverlag, Wiesbaden<br> <strong>Series:</strong> Wirtschaftswissenschaft<br> <strong>Extent:</strong> XVI, 163 S. (Online-Ressource)<br> <strong>Year:</strong> 1999<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Klaus Wilde<br> <strong>Secondary Reviewer:</strong> <strong>Prof.&nbsp;Dr.&nbsp;Ulrich Küsters</strong><br> <strong>Title in English:</strong> Regional Marketing Budgeting: Approaches to Decision Support<br> <a href="https://opac.ku.de/">📚 OPAC</a> | <a href="https://doi.org/10.1007/978-3-322-81043-4">📄 DOI</a></p>
+</section>
+<section id="theorie-und-empirie-der-geldnachfrage-eine-saisonale-kointegrationsanalyse-liquiditätsorientierter-geldmengen" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="theorie-und-empirie-der-geldnachfrage-eine-saisonale-kointegrationsanalyse-liquiditätsorientierter-geldmengen">Theorie und Empirie der Geldnachfrage: Eine saisonale Kointegrationsanalyse liquiditätsorientierter Geldmengen</h3>
+<p><strong>Klaus Eberl</strong></p>
+<p><em>1999-07-19</em></p>
+<p><strong>ISBN:</strong> 978-3-89518-264-8<br> <strong>Publisher:</strong> Metropolis-Verlag, Marburg<br> <strong>Series:</strong> Hochschulschriften ; 59<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Johannes Schneider<br> <strong>Secondary Reviewer:</strong> <strong>Prof.&nbsp;Dr.&nbsp;Ulrich Küsters</strong><br> <strong>Title in English:</strong> Theory and Empirics of Money Demand: A Seasonal Cointegration Analysis of Liquidity-Oriented Money Aggregates<br> <a href="https://opac.ku.de/">📚 OPAC</a></p>
+</section>
+<section id="section-12" class="level3">
+<h3 class="anchored" data-anchor-id="section-12">2000</h3>
+</section>
+<section id="informationspräsentation-in-marketing-decision-support-systemen-möglichkeiten-und-grenzen-der-informationsvisualisierung" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="informationspräsentation-in-marketing-decision-support-systemen-möglichkeiten-und-grenzen-der-informationsvisualisierung">Informationspräsentation in Marketing Decision Support Systemen: Möglichkeiten und Grenzen der Informationsvisualisierung</h3>
+<p><strong>Bernd-Arthur Scheed</strong></p>
+<p><em>2000-07-25</em></p>
+<p><strong>ISBN:</strong> 978-3-931757-74-8<br> <strong>Publisher:</strong> CS Press, München<br> <strong>Year:</strong> 2000<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Klaus Wilde<br> <strong>Secondary Reviewer:</strong> <strong>Prof.&nbsp;Dr.&nbsp;Ulrich Küsters</strong><br> <strong>Title in English:</strong> Information Presentation in Marketing Decision Support Systems: Possibilities and Limitations of Information Visualization<br> <a href="https://opac.ku.de/">📚 OPAC</a></p>
+</section>
+<section id="section-13" class="level3">
+<h3 class="anchored" data-anchor-id="section-13">2001</h3>
+</section>
+<section id="wissensmanagement-in-der-langfristprognostik" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="wissensmanagement-in-der-langfristprognostik">Wissensmanagement in der Langfristprognostik</h3>
+<p><strong>Hajo Hippner</strong></p>
+<p><em>2001-03-29</em></p>
+<p><strong>ISBN:</strong> 978-3-89936-935-0<br> <strong>Publisher:</strong> Josef Eul Verlag, Lohmar<br> <strong>Series:</strong> Planung, Organisation und Unternehmungsführung ; 73<br> <strong>Extent:</strong> XIII, 361 S.<br> <strong>Year:</strong> 2001<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Klaus Wilde<br> <strong>Secondary Reviewer:</strong> <strong>Prof.&nbsp;Dr.&nbsp;Ulrich Küsters</strong><br> <strong>Title in English:</strong> Knowledge Management in Long-Term Forecasting<br> <a href="https://opac.ku.de/">📚 OPAC</a> | <a href="https://d-nb.info/962178535">📄 DNB</a></p>
+</section>
+<section id="conjoint-analyse-mit-vielen-merkmalen-monte-carlo-untersuchung-einer-gebrückten-conjoint-analyse" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="conjoint-analyse-mit-vielen-merkmalen-monte-carlo-untersuchung-einer-gebrückten-conjoint-analyse">Conjoint-Analyse mit vielen Merkmalen: Monte Carlo-Untersuchung einer gebrückten Conjoint-Analyse</h3>
+<p><strong>Christian von Thaden</strong></p>
+<p><em>2001-03-29</em></p>
+<p><strong>ISBN:</strong> 978-3-631-38531-9<br> <strong>Publisher:</strong> Peter Lang, Frankfurt am Main<br> <strong>Series:</strong> Europäische Hochschulschriften ; 2883<br> <strong>Extent:</strong> XVIII, 204 S., 46 Abb., 51 Tab.<br> <strong>Year:</strong> 2002<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Joachim Büschken<br> <strong>Secondary Reviewer:</strong> <strong>Prof.&nbsp;Dr.&nbsp;Ulrich Küsters</strong><br> <strong>Title in English:</strong> Conjoint Analysis with Many Attributes: Monte Carlo Study of a Bridged Conjoint Analysis<br> <a href="https://opac.ku.de/">📚 OPAC</a></p>
+</section>
+<section id="section-14" class="level3">
+<h3 class="anchored" data-anchor-id="section-14">2002</h3>
+</section>
+<section id="studies-of-chinese-bond-markets-an-empirical-approach" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="studies-of-chinese-bond-markets-an-empirical-approach">Studies of Chinese Bond Markets: An Empirical Approach</h3>
+<p><strong>Anxing Wang</strong></p>
+<p><em>2002-10-31</em></p>
+<p><strong>ISBN:</strong> 978-3-631-50760-5<br> <strong>Publisher:</strong> Peter Lang, Frankfurt am Main<br> <strong>Series:</strong> European University Studies; 50760<br> <strong>Extent:</strong> 148 p.<br> <strong>Year:</strong> 2003<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Johannes Schneider<br> <strong>Secondary Reviewer:</strong> <strong>Prof.&nbsp;Dr.&nbsp;Ulrich Küsters</strong><br> <a href="https://opac.ku.de/">📚 OPAC</a></p>
+</section>
+<section id="section-15" class="level3">
+<h3 class="anchored" data-anchor-id="section-15">2003</h3>
+</section>
+<section id="kanban-controlled-manufacturing-systems" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="kanban-controlled-manufacturing-systems">Kanban-Controlled Manufacturing Systems</h3>
+<p><strong>Georg N. Krieg</strong></p>
+<p><em>2003-09-17</em></p>
+<p><strong>ISBN:</strong> 978-3-540-22999-5 (Softcover), 978-3-540-27146-8 (eBook)<br> <strong>Publisher:</strong> Springer, Berlin/Heidelberg<br> <strong>Series:</strong> Lecture Notes in Economics and Mathematical Systems; 549<br> <strong>Extent:</strong> IX, 238 p.<br> <strong>Year:</strong> 2005<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Heinrich Kuhn<br> <strong>Secondary Reviewer:</strong> <strong>Prof.&nbsp;Dr.&nbsp;Ulrich Küsters</strong><br> <a href="https://opac.ku.de/">📚 OPAC</a> | <a href="https://doi.org/10.1007/b138676">📄 DOI</a></p>
+</section>
+<section id="die-partielle-risikoanalyse-in-der-langfristprognose" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="die-partielle-risikoanalyse-in-der-langfristprognose">Die partielle Risikoanalyse in der Langfristprognose</h3>
+<p><strong>Ralph Berchtenbreiter</strong></p>
+<p><em>2003-10-22</em></p>
+<p><strong>ISBN:</strong> 978-3-89936-188-9<br> <strong>Publisher:</strong> Josef Eul Verlag, Lohmar/Köln<br> <strong>Series:</strong> Quantitative Ökonomie ; 139<br> <strong>Extent:</strong> XXXI, 439 S., graph. Darst.<br> <strong>Year:</strong> 2004<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Klaus Wilde<br> <strong>Secondary Reviewer:</strong> <strong>Prof.&nbsp;Dr.&nbsp;Ulrich Küsters</strong><br> <strong>Title in English:</strong> Partial Risk Analysis in Long-Term Forecasting<br> <a href="https://opac.ku.de/">📚 OPAC</a></p>
+</section>
+<section id="section-16" class="level3">
+<h3 class="anchored" data-anchor-id="section-16">2007</h3>
+</section>
+<section id="text-mining-im-customer-relationship-management" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="text-mining-im-customer-relationship-management">Text Mining im Customer Relationship Management</h3>
+<p><strong>René Rentzmann</strong></p>
+<p><em>2007-10-16</em></p>
+<p><strong>ISBN:</strong> 978-3-8300-3510-7 (Print), 978-3-339-03510-3 (eBook)<br> <strong>Publisher:</strong> Verlag Dr.&nbsp;Kovač, Hamburg<br> <strong>Series:</strong> Innovative Betriebswirtschaftliche Forschung und Praxis ; 216<br> <strong>ISSN:</strong> 1437-787X<br> <strong>Extent:</strong> XXIV, 203 S., graph. Darst.<br> <strong>Year:</strong> 2008<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Klaus Wilde<br> <strong>Secondary Reviewer:</strong> <strong>Prof.&nbsp;Dr.&nbsp;Ulrich Küsters</strong><br> <strong>Title in English:</strong> Text Mining in Customer Relationship Management<br> <a href="https://opac.ku.de/">📚 OPAC</a> | <a href="https://www.verlagdrkovac.de/978-3-8300-3510-7.htm">📄 Publisher</a></p>
+</section>
+<section id="erfolgsmessung-informationsorientierter-websites" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="erfolgsmessung-informationsorientierter-websites">Erfolgsmessung informationsorientierter Websites</h3>
+<p><strong>Carsten Stolz</strong></p>
+<p><em>2007-10-24</em></p>
+<p><strong>ISBN:</strong> 978-3-8370-5935-9<br> <strong>Publisher:</strong> BoD – Books on Demand<br> <strong>Extent:</strong> 200 S.<br> <strong>Year:</strong> 2010 (Druckausgabe)<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Klaus Wilde<br> <strong>Secondary Reviewer:</strong> <strong>Prof.&nbsp;Dr.&nbsp;Ulrich Küsters</strong><br> <strong>Note:</strong> Dissertation 2007, Druckausgabe 2010<br> <strong>Title in English:</strong> Performance Measurement of Information-Oriented Websites<br> <a href="https://opac.ku.de/">📚 OPAC</a> | <a href="https://opus-bayern.de/ku-eichstaett/volltexte/2008/52">📄 Full Text</a></p>
+</section>
+<section id="section-17" class="level3">
+<h3 class="anchored" data-anchor-id="section-17">2008</h3>
+</section>
+<section id="hierarchische-produktionsplanung-bei-unsicherheit" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="hierarchische-produktionsplanung-bei-unsicherheit">Hierarchische Produktionsplanung bei Unsicherheit</h3>
+<p><strong>Marina Gebhard</strong></p>
+<p><em>2008-12-17</em></p>
+<p><strong>ISBN:</strong> 978-3-8349-1677-8 (Print), 978-3-8349-9677-4 (eBook)<br> <strong>Publisher:</strong> Gabler, Wiesbaden<br> <strong>Series:</strong> Gabler Edition Wissenschaft: Produktion und Logistik<br> <strong>Extent:</strong> XXVI, 191 S.<br> <strong>Year:</strong> 2009<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Heinrich Kuhn<br> <strong>Secondary Reviewer:</strong> <strong>Prof.&nbsp;Dr.&nbsp;Ulrich Küsters</strong><br> <strong>Title in English:</strong> Hierarchical Production Planning under Uncertainty<br> <a href="https://opac.ku.de/">📚 OPAC</a> | <a href="https://edoc.ku.de/id/eprint/2059/">📄 eDoc</a></p>
+</section>
+<section id="section-18" class="level3">
+<h3 class="anchored" data-anchor-id="section-18">2009</h3>
+</section>
+<section id="revenue-management-for-manufacturing-companies" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="revenue-management-for-manufacturing-companies">Revenue Management for Manufacturing Companies</h3>
+<p><strong>Florian Defregger</strong></p>
+<p><em>2009-01-28</em></p>
+<p><strong>ISBN:</strong> 978-3-937404-70-7<br> <strong>Publisher:</strong> Kölner Wissenschaftsverlag, Köln<br> <strong>Extent:</strong> XXII, 155 p.<br> <strong>Year:</strong> 2009<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Heinrich Kuhn<br> <strong>Secondary Reviewer:</strong> <strong>Prof.&nbsp;Dr.&nbsp;Ulrich Küsters</strong><br> <a href="https://opac.ku.de/">📚 OPAC</a> | <a href="https://edoc.ku.de/id/eprint/2107/">📄 eDoc</a></p>
+</section>
+<section id="zinssensitivität-und-fristentransformation-deutscher-finanzdienstleister-eine-empirische-untersuchung-anhand-von-kapitalmarktdaten" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="zinssensitivität-und-fristentransformation-deutscher-finanzdienstleister-eine-empirische-untersuchung-anhand-von-kapitalmarktdaten">Zinssensitivität und Fristentransformation deutscher Finanzdienstleister: Eine empirische Untersuchung anhand von Kapitalmarktdaten</h3>
+<p><strong>Stephan Simon</strong></p>
+<p><em>2009-07-15</em></p>
+<p><strong>ISBN:</strong> 978-3-8381-1560-3<br> <strong>Publisher:</strong> Südwestdeutscher Verlag für Hochschulschriften<br> <strong>Extent:</strong> 364 S.<br> <strong>Year:</strong> 2010<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Marco Wilkens<br> <strong>Secondary Reviewer:</strong> <strong>Prof.&nbsp;Dr.&nbsp;Ulrich Küsters</strong><br> <strong>Title in English:</strong> Interest Rate Sensitivity and Maturity Transformation of German Financial Service Providers: An Empirical Study Using Capital Market Data<br> <a href="https://opac.ku.de/">📚 OPAC</a> | <a href="https://edoc.ku.de/id/eprint/22428/">📄 eDoc</a></p>
+</section>
+<section id="section-19" class="level3">
+<h3 class="anchored" data-anchor-id="section-19">2010</h3>
+</section>
+<section id="integrated-transportation-and-production-planning" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="integrated-transportation-and-production-planning">Integrated Transportation and Production Planning</h3>
+<p><strong>Thomas Liske</strong></p>
+<p><em>2010-06-09</em></p>
+<p><strong>ISBN:</strong> 978-3-8300-5325-5 (Print), 978-3-339-05325-1 (eBook)<br> <strong>Publisher:</strong> Verlag Dr.&nbsp;Kovač, Hamburg<br> <strong>Series:</strong> Logistics Management in Research and Practice; 33<br> <strong>ISSN:</strong> 1611-8979<br> <strong>Extent:</strong> 168 p.<br> <strong>Year:</strong> 2010<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Heinrich Kuhn<br> <strong>Secondary Reviewer:</strong> <strong>Prof.&nbsp;Dr.&nbsp;Ulrich Küsters</strong><br> <a href="https://opac.ku.de/">📚 OPAC</a> | <a href="https://edoc.ku.de/id/eprint/5366/">📄 eDoc</a> | <a href="https://shop.verlagdrkovac.de/products/integrated-transportation-and-production-planning">📄 Publisher</a></p>
+</section>
+<section id="performance-analysis-and-optimization-of-periodic-review-inventory-systems" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="performance-analysis-and-optimization-of-periodic-review-inventory-systems">Performance Analysis and Optimization of Periodic Review Inventory Systems</h3>
+<p><strong>Thomas Wensing</strong></p>
+<p><em>2010-09-13</em></p>
+<p><strong>ISBN:</strong> 978-3-642-20478-4 (Softcover), 978-3-642-20479-1 (eBook)<br> <strong>Publisher:</strong> Springer, Berlin/Heidelberg<br> <strong>Series:</strong> Lecture Notes in Economics and Mathematical Systems; 651<br> <strong>Extent:</strong> 151 p.<br> <strong>Year:</strong> 2011<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Heinrich Kuhn<br> <strong>Secondary Reviewer:</strong> <strong>Prof.&nbsp;Dr.&nbsp;Ulrich Küsters</strong><br> <a href="https://opac.ku.de/">📚 OPAC</a> | <a href="https://edoc.ku.de/id/eprint/10868/">📄 eDoc</a> | <a href="https://doi.org/10.1007/978-3-642-20479-1">📄 DOI</a></p>
+</section>
+<section id="section-20" class="level3">
+<h3 class="anchored" data-anchor-id="section-20">2011</h3>
+</section>
+<section id="bewertung-und-risikoanalyse-variabel-verzinslicher-kundengeschäfte-ein-kapitalmarktkonsistenter-bewertungsansatz-und-dessen-analyse" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="bewertung-und-risikoanalyse-variabel-verzinslicher-kundengeschäfte-ein-kapitalmarktkonsistenter-bewertungsansatz-und-dessen-analyse">Bewertung und Risikoanalyse variabel verzinslicher Kundengeschäfte: Ein kapitalmarktkonsistenter Bewertungsansatz und dessen Analyse</h3>
+<p><strong>Arne Krombach</strong></p>
+<p><em>2011-05-09</em></p>
+<p><strong>URN:</strong> urn:nbn:de:bvb:824-opus-946<br> <strong>University:</strong> Katholische Universität Eichstätt-Ingolstadt<br> <strong>Extent:</strong> Online-Ressource<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Marco Wilkens<br> <strong>Secondary Reviewer:</strong> <strong>Prof.&nbsp;Dr.&nbsp;Ulrich Küsters</strong><br> <strong>Topics:</strong> Zinsänderungsrisiko, Optionspreistheorie, Bankenaufsicht, Kontokorrent, Spareinlage<br> <strong>Title in English:</strong> Valuation and Risk Analysis of Variable-Rate Customer Business: A Capital Market-Consistent Valuation Approach and Its Analysis<br> <a href="https://opac.ku.de/">📚 OPAC</a> | <a href="https://edoc.ku.de/id/eprint/22354/">📄 eDoc</a> | <a href="https://nbn-resolving.org/urn:nbn:de:bvb:824-opus-946">📄 Full Text</a></p>
+</section>
+<section id="adaptive-real-time-technologien-im-customer-relationship-management-eine-betrachtung-aus-der-perspektive-des-kampagnenmanagements" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="adaptive-real-time-technologien-im-customer-relationship-management-eine-betrachtung-aus-der-perspektive-des-kampagnenmanagements">Adaptive Real-time Technologien im Customer Relationship Management: Eine Betrachtung aus der Perspektive des Kampagnenmanagements</h3>
+<p><strong>Lukas Grieser</strong></p>
+<p><em>2011-07-27</em></p>
+<p><strong>ISBN:</strong> 978-3-8300-6037-6 (Print), 978-3-339-06037-2 (eBook)<br> <strong>Publisher:</strong> Verlag Dr.&nbsp;Kovač, Hamburg<br> <strong>Series:</strong> Studien zur Wirtschaftsinformatik ; 64<br> <strong>Extent:</strong> XXII, 177 S.<br> <strong>Year:</strong> 2012<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Klaus Wilde<br> <strong>Secondary Reviewer:</strong> <strong>Prof.&nbsp;Dr.&nbsp;Ulrich Küsters</strong><br> <strong>Title in English:</strong> Adaptive Real-time Technologies in Customer Relationship Management: A Consideration from the Perspective of Campaign Management<br> <a href="https://opac.ku.de/">📚 OPAC</a> | <a href="https://edoc.ku.de/id/eprint/8330/">📄 eDoc</a> | <a href="https://www.verlagdrkovac.de/978-3-8300-6037-6.htm">📄 Publisher</a></p>
+</section>
+<section id="heterogenität-im-antwortverhalten-bei-kundenzufriedenheitsbefragungen-ein-bayesianischer-mixture-modell-ansatz" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="heterogenität-im-antwortverhalten-bei-kundenzufriedenheitsbefragungen-ein-bayesianischer-mixture-modell-ansatz">Heterogenität im Antwortverhalten bei Kundenzufriedenheitsbefragungen: Ein Bayesianischer Mixture-Modell-Ansatz</h3>
+<p><strong>Nino Hardt</strong></p>
+<p><em>2011-12-07</em></p>
+<p><strong>ISBN:</strong> 978-3-8300-6203-5 (Print), 978-3-339-06203-1 (eBook)<br> <strong>Publisher:</strong> Verlag Dr.&nbsp;Kovač, Hamburg<br> <strong>Series:</strong> Studien zur Wirtschaftsinformatik ; 66<br> <strong>Extent:</strong> XVIII, 195 S.<br> <strong>Year:</strong> 2012<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Joachim Büschken<br> <strong>Secondary Reviewer:</strong> <strong>Prof.&nbsp;Dr.&nbsp;Ulrich Küsters</strong><br> <strong>Title in English:</strong> Heterogeneity in Response Behavior in Customer Satisfaction Surveys: A Bayesian Mixture Model Approach<br> <a href="https://opac.ku.de/">📚 OPAC</a> | <a href="https://edoc.ku.de/id/eprint/10240/">📄 eDoc</a> | <a href="https://www.verlagdrkovac.de/978-3-8300-6203-5.htm">📄 Publisher</a></p>
+</section>
+<section id="section-21" class="level3">
+<h3 class="anchored" data-anchor-id="section-21">2014</h3>
+</section>
+<section id="stochastische-dynamische-losgrößenplanung-mit-positiven-bestellvorlaufzeiten" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="stochastische-dynamische-losgrößenplanung-mit-positiven-bestellvorlaufzeiten">Stochastische dynamische Losgrößenplanung mit positiven Bestellvorlaufzeiten</h3>
+<p><strong>Andreas Popp</strong></p>
+<p><em>2014-03-11</em></p>
+<p><strong>URN:</strong> urn:nbn:de:bvb:824-opus4-2543<br> <strong>University:</strong> Katholische Universität Eichstätt-Ingolstadt<br> <strong>Extent:</strong> VIII, 90 S.<br> <strong>Year:</strong> 2015<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Heinrich Kuhn<br> <strong>Secondary Reviewer:</strong> <strong>Prof.&nbsp;Dr.&nbsp;Ulrich Küsters</strong><br> <strong>Topics:</strong> Supply Chain Management, Inventory Management, Stochastic Optimization<br> <strong>Title in English:</strong> Stochastic Dynamic Lot-Sizing with Positive Lead Times<br> <a href="https://opac.ku.de/">📚 OPAC</a> | <a href="https://edoc.ku.de/id/eprint/17685/">📄 eDoc</a> | <a href="https://nbn-resolving.org/urn:nbn:de:bvb:824-opus4-2543">📄 Full Text</a></p>
+</section>
+<section id="section-22" class="level3">
+<h3 class="anchored" data-anchor-id="section-22">2015</h3>
+</section>
+<section id="wavelets-im-rahmen-der-econophysik-eine-naturwissenschaftlich-geprägte-analyse-von-finanzmärkten" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="wavelets-im-rahmen-der-econophysik-eine-naturwissenschaftlich-geprägte-analyse-von-finanzmärkten">Wavelets im Rahmen der Econophysik: Eine naturwissenschaftlich geprägte Analyse von Finanzmärkten</h3>
+<p><strong>Jakub Hodek</strong></p>
+<p><em>2015-04-07</em></p>
+<p><strong>DNB:</strong> 1074192613<br> <strong>University:</strong> Katholische Universität Eichstätt-Ingolstadt<br> <strong>Topics:</strong> Wavelet-Transformation, Spektralanalyse, Finanzmärkte, Fraktale, Portfoliooptimierung<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Johannes Schneider<br> <strong>Secondary Reviewer:</strong> <strong>Prof.&nbsp;Dr.&nbsp;Ulrich Küsters</strong><br> <strong>Title in English:</strong> Wavelets in Econophysics: A Natural Science-Based Analysis of Financial Markets<br> <a href="https://opac.ku.de/">📚 OPAC</a> | <a href="https://edoc.ku.de/id/eprint/263/">📄 eDoc</a> | <a href="https://d-nb.info/1074192613">📄 DNB</a></p>
+</section>
+<section id="section-23" class="level3">
+<h3 class="anchored" data-anchor-id="section-23">2017</h3>
+</section>
+<section id="a-business-intelligence-method-to-discover-the-role-of-customers-emotions-as-expressed-through-online-customer-reviews" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="a-business-intelligence-method-to-discover-the-role-of-customers-emotions-as-expressed-through-online-customer-reviews">A Business Intelligence Method to Discover the Role of Customers’ Emotions as Expressed through Online Customer Reviews</h3>
+<p><strong>Armin Felbermayr</strong></p>
+<p><em>2017</em></p>
+<p><strong>University:</strong> Catholic University of Eichstätt-Ingolstadt<br> <strong>Topics:</strong> Business Intelligence, Customer Emotions, Online Reviews, Sentiment Analysis, CRM<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Klaus Wilde<br> <strong>Secondary Reviewer:</strong> <strong>Prof.&nbsp;Dr.&nbsp;Ulrich Küsters</strong><br> <a href="https://opac.ku.de/">📚 OPAC</a> | <a href="https://edoc.ku.de/id/eprint/27983/">📄 eDoc</a></p>
+</section>
+<hr>
+</section>
+<section id="habilitations" class="level2">
+<h2 class="anchored" data-anchor-id="habilitations">Habilitations</h2>
+<section id="architektur-für-marketinginformationssysteme" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="architektur-für-marketinginformationssysteme">Architektur für Marketinginformationssysteme</h3>
+<p><strong>Alfred Schweiger</strong></p>
+<p><em>2000 (Habilitation 1999)</em></p>
+<p><strong>ISBN:</strong> 978-3-8244-4384-0 (Print), 978-3-663-05652-2 (eBook)<br> <strong>Publisher:</strong> Deutscher Universitätsverlag, Wiesbaden<br> <strong>Series:</strong> Wirtschaftsinformatik<br> <strong>Extent:</strong> XIX, 388 S., 50 Abb.<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Klaus Wilde<br> <strong>Secondary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Bernd Stauss, Prof.&nbsp;Dr.&nbsp;Ulrich Küsters<br> <strong>Title in English:</strong> Architecture for Marketing Information Systems<br> <a href="https://opac.ku.de/">📚 OPAC</a> | <a href="https://doi.org/10.1007/978-3-663-05652-2">📄 DOI</a></p>
+</section>
+<section id="cumulative-habilitation-customer-relationship-management" class="level3 dissertation-item">
+<h3 class="anchored" data-anchor-id="cumulative-habilitation-customer-relationship-management">Cumulative Habilitation: Customer Relationship Management</h3>
+<p><strong>Hajo Hippner</strong></p>
+<p><em>2007</em></p>
+<p><strong>Type:</strong> Cumulative Habilitation (not published as a monograph)<br> <strong>Topic:</strong> Campaign Management, CRM Systems, Data Mining in Marketing<br> <strong>Primary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Klaus Wilde<br> <strong>Secondary Reviewer:</strong> Prof.&nbsp;Dr.&nbsp;Bernd Stauss, Prof.&nbsp;Dr.&nbsp;Ulrich Küsters<br> <strong>Note:</strong> Habilitation was completed cumulatively based on multiple publications on CRM and Data Mining<br> <a href="https://opac.ku.de/">📚 OPAC</a></p>
+</section>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Kopiert");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Kopiert");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>© 2026 Prof.&nbsp;Dr.&nbsp;Ulrich Küsters | <a href="mailto:ulrich.kuesters@ku.de">Email</a> | <a href="https://www.linkedin.com/in/ulrich-küsters-a884a3271/">LinkedIn</a> | <a href="impressum-DE.html">Impressum</a></p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

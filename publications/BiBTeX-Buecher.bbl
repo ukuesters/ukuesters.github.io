@@ -1,0 +1,82 @@
+@manual{RodingKuestersArminger1985,
+  author = {Röding, Michael and Küsters, Ulrich and Arminger, Gerhard},
+  title = {KALOS : Version 1.0 - Programmbeschreibung},
+  year = {1985},
+  institution = {Zentralarchiv für empirische Sozialforschung Köln und Bergische Universität Wuppertal},
+  address = {Köln und Wuppertal}
+}
+
+@book{KuestersArminger1987a,
+  author = {Küsters, Ulrich and Arminger, Gerhard},
+  title = {Statistische Verfahren zur Analyse qualitativer Variablen},
+  year = {1987},
+  pages = {197},
+  publisher = {Mainz Verlag},
+  address = {Bergisch Gladbach},
+  isbn = {3-922565-35-8},
+  series = {Forschungsberichte der Bundesanstalt für Straßenwesen}
+}
+
+@book{Kuesters1987,
+  author = {Küsters, Ulrich},
+  title = {Hierarchische Mittelwert- und Kovarianzstrukturmodelle mit nichtmetrischen endogenen Variablen},
+  year = {1987},
+  pages = {XI, 112},
+  publisher = {Physica-Verlag},
+  address = {Heidelberg},
+  isbn = {3-7908-0388-X},
+  series = {Arbeiten zur angewandten Statistik},
+  number = {31}
+}
+
+@book{KuestersArminger1989,
+  author = {Küsters, Ulrich and Arminger, Gerhard},
+  title = {Programmieren in GAUSS: Eine Einführung in das Programmieren statistischer und numerischer Algorithmen},
+  year = {1989},
+  pages = {315},
+  publisher = {Gustav Fischer Verlag},
+  address = {Stuttgart},
+  isbn = {3-437-30016-4}
+}
+
+@book{Kuesters1992,
+  author = {Küsters, Ulrich},
+  title = {Entwicklung von regelbasierten Expertensystemen in APL2},
+  year = {1992},
+  pages = {238},
+  publisher = {Physica-Verlag},
+  address = {Heidelberg},
+  isbn = {3790805890},
+  series = {Beiträge zur Wirtschaftsinformatik},
+  number = {2}
+}
+
+@book{Kuesters1996,
+  author = {Küsters, Ulrich},
+  title = {Subjektive Interventionen und Prozeßänderungsdiagnostik in bayesianischen Prognosemodellen},
+  year = {1996},
+  pages = {45},
+  publisher = {Kastner Verlag},
+  address = {Wolnzach},
+  type = {Eichstätter Hochschulschrift}
+}
+
+@book{KuestersBell1999,
+  author = {Küsters, Ulrich and Bell, Michael},
+  title = {The Forecast Report: a Comparative Survey of Commercial Forecasting Systems},
+  year = {1999},
+  pages = {644},
+  publisher = {IT Research GmbH},
+  address = {Höhenkirchen; Brookline},
+  isbn = {3-933030-15-3}
+}
+
+@book{HippnerKuestersMeyerWilde2001,
+  editor = {Hippner, Hajo and Küsters, Ulrich and Meyer, Matthias and Wilde, Klaus D.},
+  title = {Handbuch Data Mining im Marketing: knowledge discovery in marketing databases},
+  year = {2001},
+  pages = {1042},
+  publisher = {Vieweg},
+  address = {Braunschweig},
+  isbn = {3-528-05713-0}
+}

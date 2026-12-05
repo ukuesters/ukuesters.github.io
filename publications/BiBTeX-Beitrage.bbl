@@ -1,0 +1,448 @@
+@inbook{KuestersArminger1985a,
+  author = {Küsters, Ulrich and Arminger, Gerhard},
+  title = {Simultaneous Equation Systems with Categorical Observed Variables},
+  booktitle = {Generalized Linear Models},
+  editor = {Gilchrist, Ronald and Francis, Brian and Whittaker, J.},
+  series = {Lecture Notes in Statistics},
+  volume = {32},
+  year = {1985},
+  pages = {15--26},
+  publisher = {Springer Verlag},
+  address = {Berlin Heidelberg New York Tokyo}
+}
+
+
+@inproceedings{KuestersArminger1988,
+  author = {Küsters, Ulrich and Arminger, Gerhard},
+  title = {Latent Trait Models with Indicators of Mixed Measurement Level},
+  booktitle = {Latent Trait and Latent Class Models},
+  editor = {Langeheine, R. and Rost, J.},
+  year = {1988},
+  pages = {51--73},
+  publisher = {Plenum Publisher}
+}
+
+
+@inproceedings{Kuesters1988b,
+  author = {Küsters, Ulrich},
+  title = {LIMDEP - Ein vielseitiges Programmsystem zur Schätzung von Regressionsmodellen für abhängige Variablen beliebigen Meßniveaus},
+  booktitle = {Fortschritte der Statistik Software 1},
+  editor = {Faulbaum, F. and Uehlinger, H.M.},
+  year = {1988},
+  pages = {289--298},
+  publisher = {Gustav Fischer Verlag}
+}
+
+
+@inproceedings{KuestersBianchi1994,
+  author = {Küsters, Ulrich and Bianchi, Carlo},
+  title = {RESI: a short tutorial on regression diagnostics},
+  booktitle = {Software Sperimentali per la Statistica},
+  editor = {Calzolari, G.},
+  year = {1994},
+  pages = {45--70},
+  address = {Firenze}
+}
+
+
+  author = {Arminger, Gerhard and Küsters, Ulrich},
+  title = {Rezension von: Fahrmeir, Ludwig and Hamerle, A.: Multivariate statistische Verfahren},
+  journal = {Statistische Hefte},
+  year = {1985},
+  volume = {26},
+  pages = {71--78}
+
+
+  author = {Küsters, Ulrich},
+  title = {Rezension von: Andreß, Hans-Jürgen: GLIM: verallgemeinerte lineare Modelle},
+  journal = {Statistical Software Newsletter},
+  year = {1986},
+  volume = {12},
+  number = {3},
+  pages = {142}
+
+
+  author = {Arminger, Gerhard and Küsters, Ulrich},
+  title = {Statistische Verfahren zur Analyse qualitativer Variablen},
+  year = {1986},
+  pages = {197},
+  series = {Forschungsberichte der Bundesanstalt für Straßenwesen},
+  number = {147}
+
+
+  author = {Arminger, Gerhard and Küsters, Ulrich},
+  title = {Analyse von Kontingenztabellen und qualitativen abhängigen Variablen},
+  booktitle = {Statistik-Software},
+  year = {1986},
+  pages = {15--32},
+  publisher = {Fischer}
+
+
+  author = {Küsters, Ulrich and Arminger, Gerhard},
+  title = {Hierarchische Mittelwert- und Kovarianzstrukturmodelle mit nichtmetrischen endogenen Variablen},
+  booktitle = {Operations Research Proceedings 1985},
+  year = {1986},
+  pages = {347--357},
+  publisher = {Springer}
+
+
+  author = {Küsters, Ulrich},
+  title = {LIMDEP: ein vielseitiges Programmsystem zur Schätzung von Regressionsmodellen für abhängige Variablen beliebigen Meßniveaus},
+  booktitle = {Fortschritte der Statistik-Software 1},
+  year = {1988},
+  pages = {289--298},
+  publisher = {Fischer}
+
+
+  author = {Küsters, Ulrich},
+  title = {Hierarchical mean and covariance structure models},
+  journal = {Statistical Papers},
+  year = {1989},
+  volume = {30},
+  number = {1},
+  pages = {83--104}
+
+
+  author = {Arminger, Gerhard and Küsters, Ulrich},
+  title = {Construction principles for latent trait models},
+  journal = {Sociological Methodology},
+  year = {1989},
+  volume = {19},
+  number = {1},
+  pages = {369--393},
+  doi = {10.2307/270958}
+
+
+  author = {Küsters, Ulrich and Arminger, Gerhard},
+  title = {Programmieren in GAUSS: eine Einführung in das Programmieren statistischer und numerischer Algorithmen},
+  year = {1989},
+  pages = {VIII, 315},
+  publisher = {Fischer}
+
+
+  author = {Küsters, Ulrich},
+  title = {A note on sequential ML estimates and their asymptotic covariances},
+  journal = {Statistical Papers},
+  year = {1990},
+  volume = {31},
+  number = {1},
+  pages = {131--145}
+
+
+  author = {Küsters, Ulrich and Schepers, Andreas},
+  title = {Modelle zur Analyse von zensierten, dichotomen und ordinalen Paneldaten},
+  booktitle = {Lineare Modelle zur Analyse von Paneldaten},
+  year = {1990},
+  pages = {173--200},
+  publisher = {Westdeutscher Verlag}
+
+
+  author = {Küsters, Ulrich and Schepers, Andreas},
+  title = {LISCOMP: a Program to Analyse Linear Structural Equations with Non-metric Indicators},
+  booktitle = {Fortschritte der Statistik-Software 2},
+  year = {1990},
+  pages = {126--135},
+  publisher = {Fischer}
+
+
+  author = {Küsters, Ulrich},
+  title = {Rezension von: Thisted, Ronald A.: Elements of Statistical Computing},
+  journal = {Journal of applied econometrics},
+  year = {1991},
+  volume = {6},
+  number = {2},
+  pages = {220--224}
+
+
+  author = {Küsters, Ulrich},
+  title = {Analysis of Non-metric Dependent Variables},
+  booktitle = {Computers in the Humanities and the Social Sciences},
+  year = {1991},
+  pages = {241--246},
+  publisher = {Saur}
+
+
+  author = {Küsters, Ulrich},
+  title = {Analyse von qualitativen abhängigen Variablen},
+  booktitle = {Neue Methoden der Analyse historischer Daten},
+  year = {1991},
+  pages = {9--40},
+  publisher = {Scripta Mercaturae Verlag}
+
+
+  author = {Arminger, Gerhard and Küsters, Ulrich},
+  title = {Toward a General Model for Longitudinal Change in Categorical and Continuous Variables Observed with Error},
+  booktitle = {Statistical Models for Longitudinal Studies of Health},
+  year = {1991},
+  pages = {367--381},
+  publisher = {Oxford University Press}
+
+
+  author = {Schepers, Andreas and Arminger, Gerhard and Küsters, Ulrich},
+  title = {The analysis of non-metric endogenous variables in latent variable models: the MECOSA approach},
+  booktitle = {Econometric Decision Models},
+  year = {1991},
+  pages = {459--472},
+  publisher = {Springer}
+
+
+  author = {Küsters, Ulrich},
+  title = {Programming Languages for the Development of Statistical Expert Systems},
+  booktitle = {Advances in Statistical Software 3},
+  editor = {Faulbaum, Frank},
+  year = {1992},
+  pages = {19--30},
+  publisher = {Fischer}
+
+
+  author = {Küsters, Ulrich},
+  title = {Software Review: Autobox 3.0 and SCA PC-Expert},
+  journal = {The Forum: joint newsletter of IABF and IIF},
+  year = {1995},
+  volume = {8},
+  number = {2},
+  pages = {1--6}
+
+
+  author = {Küsters, Ulrich},
+  title = {Subjektive Intervention und Prozeßänderungsdiagnostik in bayesianischen Prognosemodellen},
+  year = {1996},
+  pages = {45},
+  publisher = {Kastner},
+  series = {Eichstätter Universitätsreden},
+  volume = {98}
+
+
+  author = {Küsters, Ulrich and Scharffenberger, Ulrich and Steffen, Jens Peter},
+  title = {Outlier Diagnostics in ARMAX Models},
+  booktitle = {Advances in statistical software 5},
+  year = {1996},
+  pages = {569--579},
+  publisher = {Lucius & Lucius}
+
+
+  author = {Küsters, Ulrich and Steffen, Jens Peter},
+  title = {Matrix Programming Languages for Statistical Computing: a Detailed Comparison of GAUSS, MATLAB and Ox},
+  year = {1996},
+  pages = {41}
+
+
+  author = {Küsters, Ulrich and Steffen, Jens Peter},
+  title = {Outlier Recognition Time Path in SARIMAX models: a case study},
+  year = {1996},
+  pages = {12}
+
+
+  author = {Küsters, Ulrich and Steffen, Jens Peter},
+  title = {Matrix Programming Languages for Statistical Computing: a Comparison of GAUSS, MATLAB and Ox},
+  booktitle = {Advances in statistical software 6},
+  year = {1997},
+  pages = {349--362},
+  publisher = {Lucius & Lucius}
+
+
+  author = {Küsters, Ulrich},
+  title = {Rezension von: West, Mike and Harrison, Jeff: Bayesian Forecasting and Dynamic Models},
+  journal = {Statistical Papers},
+  year = {1998},
+  volume = {39},
+  number = {3},
+  pages = {335--342}
+
+
+  author = {Küsters, Ulrich},
+  title = {Bayesianische dynamische Modelle als moderne Nachfolger exponentieller Glättungsmodelle},
+  booktitle = {Computer based marketing},
+  year = {1999},
+  pages = {625--627},
+  publisher = {Vieweg}
+
+
+  author = {Küsters, Ulrich and Steffen, Jens Peter},
+  title = {Automatische Modellselektion in SARIMAX-Modellen},
+  booktitle = {Computer based marketing},
+  year = {1999},
+  pages = {629--631},
+  publisher = {Vieweg}
+
+
+  author = {Küsters, Ulrich},
+  title = {Data Mining Methoden: Einordnung und Überblick},
+  booktitle = {Handbuch Data Mining im Marketing},
+  editor = {Hippner, Hajo and Küsters, Ulrich and Meyer, Matthias and Wilde, Klaus D.},
+  year = {2001},
+  pages = {95--130},
+  publisher = {Vieweg}
+
+
+  author = {Küsters, Ulrich and Kalinowski, Christoph},
+  title = {Traditionelle Verfahren der multivariaten Statistik},
+  booktitle = {Handbuch Data Mining im Marketing},
+  year = {2001},
+  pages = {131--192},
+  publisher = {Vieweg}
+
+
+  author = {Küsters, Ulrich and Bell, Michael},
+  title = {Zeitreihenanalyse und Prognoseverfahren: ein methodischer Überblick über klassische Ansätze},
+  booktitle = {Handbuch Data Mining im Marketing},
+  year = {2001},
+  pages = {255--297},
+  publisher = {Vieweg}
+
+
+  author = {Küsters, Ulrich},
+  title = {Rezension von: Armstrong, Jon Scott: Principles of Forecasting},
+  journal = {OR News: das Magazin der GOR},
+  year = {2002},
+  number = {16},
+  pages = {42--44}
+
+
+  author = {Küsters, Ulrich and Vogt, Oliver},
+  title = {Multivariate exponentielle Glättung: ein Fallbeispiel mit zeitreihenübergreifenden Komponenten},
+  booktitle = {Zeitreihenanalyse in der empirischen Wirtschaftsforschung},
+  year = {2004},
+  pages = {101--123},
+  publisher = {Lucius & Lucius}
+
+
+  author = {Küsters, Ulrich and Becker, Claudia},
+  title = {Monitoring von Prognosemodellen},
+  booktitle = {Prognoserechnung},
+  editor = {Mertens, Peter and Rässler, Susanne},
+  year = {2005},
+  pages = {335--365},
+  publisher = {Physica-Verlag}
+
+
+  author = {Küsters, Ulrich},
+  title = {Evaluation, Kombination und Auswahl betriebswirtschaftlicher Prognoseverfahren},
+  booktitle = {Prognoserechnung},
+  editor = {Mertens, Peter and Rässler, Susanne},
+  year = {2005},
+  pages = {367--404},
+  publisher = {Physica-Verlag}
+
+
+  author = {Küsters, Ulrich},
+  title = {Software reviews: Forecasting with SAP},
+  journal = {Foresight: The International Journal of Applied Forecasting},
+  year = {2006},
+  number = {5},
+  pages = {43}
+
+
+  author = {Küsters, Ulrich and McCullough, B. D. and Bell, Michael},
+  title = {Forecasting software: Past, present and future},
+  journal = {International Journal of Forecasting},
+  year = {2006},
+  volume = {22},
+  number = {3},
+  pages = {599--615}
+
+
+  author = {Küsters, Ulrich},
+  title = {Rezension von: Hanssens et al.: Market Response Models},
+  journal = {OR spectrum: quantitative approaches in management},
+  year = {2006},
+  volume = {26}
+
+
+  author = {Küsters, Ulrich and Thyson, Janko},
+  title = {Forecast Pro Unlimited: an Off-the-Shelf-Solution for Large-Volume Forecasting},
+  journal = {Foresight: The International Journal of Applied Forecasting},
+  year = {2008},
+  number = {11},
+  pages = {43--49}
+
+
+  author = {Scholze, Stephan and Küsters, Ulrich},
+  title = {Prognose von Geldautomatenumsätzen mit SARIMAX-Modellen: eine Fallstudie},
+  booktitle = {Selected Papers of the Annual International Conference of the German Operations Research Society},
+  year = {2008},
+  pages = {283--288},
+  publisher = {Springer}
+
+
+  author = {Küsters, Ulrich},
+  title = {Rezension von: Gilliland, Michael: The Business Forecasting Deal},
+  journal = {Foresight: The International Journal of Applied Forecasting},
+  year = {2010},
+  number = {19},
+  pages = {5--7}
+
+
+  author = {Küsters, Ulrich},
+  title = {Evaluation, Kombination und Auswahl betriebswirtschaftlicher Prognoseverfahren},
+  booktitle = {Prognoserechnung},
+  editor = {Mertens, Peter and Rässler, Susanne},
+  year = {2012},
+  publisher = {Physica-Verlag},
+  address = {Heidelberg}
+
+
+  author = {Küsters, Ulrich and Speckenbach, Jan},
+  title = {Prognose sporadischer Nachfragen},
+  booktitle = {Prognoserechnung},
+  editor = {Mertens, Peter and Rässler, Susanne},
+  year = {2012},
+  publisher = {Physica-Verlag}
+
+
+  author = {Küsters, Ulrich and Thyson, Janko and Becker, Claudia},
+  title = {Monitoring von Prognosemodellen},
+  booktitle = {Prognoserechnung},
+  editor = {Mertens, Peter and Rässler, Susanne},
+  year = {2012},
+  publisher = {Physica-Verlag}
+
+
+  author = {Kömm, Holger and Küsters, Ulrich},
+  title = {Forecasting zero-inflated price changes with a Markov switching mixture model},
+  journal = {International Journal of Forecasting},
+  year = {2015},
+  volume = {31},
+  number = {3},
+  pages = {598--608},
+  doi = {10.1016/j.ijforecast.2014.10.008}
+
+
+  author = {Küsters, Ulrich and Nieberle, Ekaterina and Speckenbach, Jan},
+  title = {Konkurrierende Prognoseverfahren für die Lagerhaltung},
+  booktitle = {Produktionsplanung und –steuerung},
+  year = {2015},
+  pages = {153--178},
+  publisher = {Springer}
+
+
+  author = {Buchwitz, Benjamin and Küsters, Ulrich},
+  title = {Should I buy my new iPhone now? Predictive Event Forecasting for Zero-Inflated Consumer Goods Prices},
+  booktitle = {Proceedings of the International Conference on Information Systems, ICIS 2018},
+  year = {2018},
+  pages = {1--16}
+
+
+  author = {Buchwitz, Benjamin and Falkenberg, Anne and Küsters, Ulrich},
+  title = {Time Series Event Forecasting in Consumer Electronic Markets using Random Forests},
+  booktitle = {Proceedings of the 2019 Pre-ICIS SIGDSA Symposium},
+  year = {2019},
+  type = {peer-reviewed paper}
+
+
+  author = {Nieberle, Ekaterina and Speckenbach, Jan and Küsters, Ulrich},
+  title = {Konkurrierende Prognoseverfahren für die Lagerhaltung},
+  booktitle = {Produktionsplanung und -steuerung},
+  editor = {Claus, Thorsten and Hermann, Frank and Manitz, Michael},
+  year = {2021},
+  pages = {183--212},
+  publisher = {Springer},
+  doi = {10.1007/978-3-662-64291-7_10}
+
+
+  author = {Reinhard, Philipp and Küsters, Ulrich and Sternbeck, Michael and Kuhn, Heinrich},
+  title = {Identifying Covid-19 lockdown net effects on the demand of grocery store sales},
+  year = {2021},
+  event = {31st European Conference on Operational Research (EURO 2021)},
+  type = {Veranstaltungsbeitrag}
+
